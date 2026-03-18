@@ -1,8 +1,8 @@
 import os
 
-LLM_BASE_URL = os.getenv("LLM_BASE_URL", "http://localhost:8002/v1")
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "http://localhost:8004/v1")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "qwen-key")
-LLM_MODEL = os.getenv("LLM_MODEL", "/models/Qwen3.5-35B-A3B")
+LLM_MODEL = os.getenv("LLM_MODEL", "/models/Qwen2.5-32B-Instruct")
 
 EMBED_BASE_URL = os.getenv("EMBED_BASE_URL", "http://localhost:8003/v1")
 EMBED_API_KEY = os.getenv("EMBED_API_KEY", "embedding-key")

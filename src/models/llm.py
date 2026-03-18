@@ -1,7 +1,19 @@
-from openai import OpenAI
+from openai import OpenAI, BadRequestError
 from configs.config import LLM_BASE_URL, LLM_API_KEY, LLM_MODEL
 
 client = OpenAI(base_url=LLM_BASE_URL, api_key=LLM_API_KEY)
+
+# ~4 chars per token; reserve max_tokens + 200 for system/overhead
+_CHARS_PER_TOKEN = 4
+_CONTEXT_RESERVE_TOKENS = 8192
+
+
+def _truncate(prompt, max_tokens, system_prompt):
+    overhead = max_tokens + 300 + (len(system_prompt) // _CHARS_PER_TOKEN if system_prompt else 0)
+    limit = (_CONTEXT_RESERVE_TOKENS - overhead) * _CHARS_PER_TOKEN
+    if len(prompt) > limit:
+        prompt = prompt[-limit:]
+    return prompt
 
 
 def generate(prompt, system_prompt=None, max_tokens=1024, temperature=0.3):
@@ -10,12 +22,22 @@ def generate(prompt, system_prompt=None, max_tokens=1024, temperature=0.3):
         messages.append({"role": "system", "content": system_prompt})
     messages.append({"role": "user", "content": prompt})
 
-    resp = client.chat.completions.create(
-        model=LLM_MODEL,
-        messages=messages,
-        max_tokens=max_tokens,
-        temperature=temperature,
-    )
+    try:
+        resp = client.chat.completions.create(
+            model=LLM_MODEL,
+            messages=messages,
+            max_tokens=max_tokens,
+            temperature=temperature,
+        )
+    except BadRequestError:
+        prompt = _truncate(prompt, max_tokens, system_prompt)
+        messages[-1]["content"] = prompt
+        resp = client.chat.completions.create(
+            model=LLM_MODEL,
+            messages=messages,
+            max_tokens=max_tokens,
+            temperature=temperature,
+        )
 
     usage = {
         "prompt_tokens": resp.usage.prompt_tokens,

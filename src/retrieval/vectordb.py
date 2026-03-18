@@ -32,8 +32,8 @@ def init_db():
     """)
     cur.execute("""
         CREATE INDEX IF NOT EXISTS chunks_embedding_idx
-        ON chunks USING ivfflat (embedding vector_cosine_ops)
-        WITH (lists = 100);
+        ON chunks USING hnsw (embedding vector_cosine_ops)
+        WITH (m = 16, ef_construction = 64);
     """)
 
     conn.commit()
