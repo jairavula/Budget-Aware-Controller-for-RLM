@@ -1,0 +1,3969 @@
+{
+  "dataset": "longbench-qasper",
+  "summary": {
+    "budget_aware_rlm_e0.001": {
+      "n": 200,
+      "avg_exact_match": 0.07,
+      "avg_f1": 0.1588,
+      "avg_semantic_similarity": 0.4968,
+      "avg_total_tokens": 7147.6,
+      "avg_cost_efficiency": 0.0521,
+      "avg_recursion_depth": 1.95,
+      "avg_elapsed": 0.64
+    }
+  },
+  "per_query": {
+    "budget_aware_rlm_e0.001": [
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2228,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3806969225406647,
+        "elapsed": 0.31,
+        "answer": "manually labelled by an expert",
+        "ground_truths": [
+          "Ground truth is not established in the paper"
+        ],
+        "budget_used": 2228,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 0,
+        "sample_id": "qasper_3ac3eef636db11635a21a61804cb28e92c546a5686dd1e12",
+        "question": "How is the ground truth for fake news established?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.5714285714285715,
+        "total_tokens": 2287,
+        "cost_efficiency": 0.24985945405709292,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.75837641954422,
+        "elapsed": 0.25,
+        "answer": "NetVLAD with ghost clusters",
+        "ground_truths": [
+          "extension of the NetVLAD, adds Ghost clusters along with the NetVLAD clusters",
+          "An extension of NetVLAD which replaces hard assignment-based clustering with soft assignment-based clustering with the additon o fusing Ghost clusters to deal with noisy content."
+        ],
+        "budget_used": 2287,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 1,
+        "sample_id": "qasper_db6c4d611b78c840972b57ee0b245003566b982feaff1084",
+        "question": "What is the GhostVLAD approach?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6838,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.28552383184432983,
+        "elapsed": 0.7,
+        "answer": "2.9%",
+        "ground_truths": [
+          "the attention model, MDREA, also outperforms the best existing research results (WAP 0.690 to 0.688)"
+        ],
+        "budget_used": 6838,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 2,
+        "sample_id": "qasper_e419f2bff9d2ab7c3b60b3250caccd2d9ae1285ec3e8e818",
+        "question": "By how much does their model outperform the state of the art results?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5308,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.39404526352882385,
+        "elapsed": 0.8,
+        "answer": "LAT feature",
+        "ground_truths": [
+          "using tweets that one has replied or quoted to as contextual information",
+          "text sequences of context tweets"
+        ],
+        "budget_used": 5308,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 3,
+        "sample_id": "qasper_9fb085a1f47673d1907f2378c90843b4b6e8622a14fe1fa9",
+        "question": "What additional features and context are proposed?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 1252,
+        "cost_efficiency": 0.7987220447284344,
+        "recursion_depth": 1,
+        "semantic_similarity": 1.0,
+        "elapsed": 0.45,
+        "answer": "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney",
+        "ground_truths": [
+          "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney",
+          "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney."
+        ],
+        "budget_used": 1252,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 4,
+        "sample_id": "qasper_14e88916523197e066dbb743339685621db47c4beb503abb",
+        "question": "Which Facebook pages did they look at?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2835,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5799617171287537,
+        "elapsed": 0.24,
+        "answer": "No",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 2835,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 5,
+        "sample_id": "qasper_c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d",
+        "question": "Do the hashtag and SemEval datasets contain only English data?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 13725,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.32577165961265564,
+        "elapsed": 1.01,
+        "answer": "Framework for MRC Gold Standard Analysis",
+        "ground_truths": [
+          "Answer with content missing: (Evaluation Metrics section) Precision, Recall, F1-scores, Strict match, METEOR, ROUGE-2"
+        ],
+        "budget_used": 13725,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 6,
+        "sample_id": "qasper_072d3de1a7122730a13a31db3eede4113af2d920814f0aaa",
+        "question": "What type of evaluation is proposed for this task?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 11546,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.42155787348747253,
+        "elapsed": 0.85,
+        "answer": "SQuAD, HotpotQA",
+        "ground_truths": [
+          "CNN/DailyMail news highlights, New York Times Annotated Corpus, XSum",
+          "the CNN/DailyMail news highlights dataset BIBREF24, the New York Times Annotated Corpus (NYT; BIBREF25), XSum BIBREF22"
+        ],
+        "budget_used": 11546,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 7,
+        "sample_id": "qasper_8fa5af6a36dd0b6b73900b2ec6f6e43a652a3e7d2b827a58",
+        "question": "What are the datasets used for evaluation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5510,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3791700005531311,
+        "elapsed": 0.54,
+        "answer": "outperforms",
+        "ground_truths": [
+          "GM$\\_$KL achieves better correlation than existing approaches for various metrics on SCWS dataset."
+        ],
+        "budget_used": 5510,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 8,
+        "sample_id": "qasper_5f00d4f6e62f4b99484eb78491f803f8143cc1b13ad33816",
+        "question": "How does this approach compare to other WSD approaches employing word embeddings?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.22222222222222224,
+        "total_tokens": 5801,
+        "cost_efficiency": 0.0383075714915053,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6549329161643982,
+        "elapsed": 0.51,
+        "answer": "average predictions",
+        "ground_truths": [
+          "simply averaging the predictions from the constituent single models"
+        ],
+        "budget_used": 5801,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 9,
+        "sample_id": "qasper_91dd7b7a6ead4025763812d70dc51c6674b0acf31bd5a5f0",
+        "question": "How does their ensemble method work?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.14285714285714288,
+        "total_tokens": 2610,
+        "cost_efficiency": 0.054734537493158195,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4910326600074768,
+        "elapsed": 0.49,
+        "answer": "Reddit forums, Internet Archive's Wayback Machine, Facebook, Twitter",
+        "ground_truths": [
+          "Friends TV sitcom, Facebook messenger chats"
+        ],
+        "budget_used": 2610,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 10,
+        "sample_id": "qasper_fe6e5087f91071369646d9d868d784a290d0d13013292b61",
+        "question": "What are the sources of the datasets?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 14809,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6280333995819092,
+        "elapsed": 0.91,
+        "answer": "unknown",
+        "ground_truths": [
+          "English",
+          "Simple English"
+        ],
+        "budget_used": 14809,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 11,
+        "sample_id": "qasper_51b9066a5f2845e2fdf0d1dcde6833f70ae49ed01aa306db",
+        "question": "what language does this paper focus on?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 19115,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.40759652853012085,
+        "elapsed": 1.42,
+        "answer": "political tweets",
+        "ground_truths": [
+          "IMDb dataset of movie reviews",
+          "IMDb"
+        ],
+        "budget_used": 19115,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 12,
+        "sample_id": "qasper_bae15e10e0f414a92fb0e943871ed25c3fc16183a3028012",
+        "question": "What sentiment analysis dataset is used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10670,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.2801811993122101,
+        "elapsed": 0.91,
+        "answer": "more than 50%",
+        "ground_truths": [
+          "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+          "F1 of 85.99 on the DL-PS dataset (dialog domain); 75.15 on EC-MT and 71.53 on EC-UQ (e-commerce domain)"
+        ],
+        "budget_used": 10670,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 13,
+        "sample_id": "qasper_d022dfe02fb2a55b4baa40fe436f616aecd3f3ced1a58d7c",
+        "question": "What accuracy does the proposed system achieve?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 9603,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5556647777557373,
+        "elapsed": 0.93,
+        "answer": "unknown",
+        "ground_truths": [
+          "No"
+        ],
+        "budget_used": 9603,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 14,
+        "sample_id": "qasper_43279ddf85ada1b163aa1b316a4df1418957058206501c26",
+        "question": "Did they experiment with this new dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3685,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.24833744764328003,
+        "elapsed": 0.57,
+        "answer": "Flickr, Natura 2000, SoilGrids, CORINE, British landscape beauty",
+        "ground_truths": [
+          "Custom dataset with user questions; set of documents, twitter posts and news articles, all related to finance.",
+          "a self-collected financial intents dataset in Portuguese"
+        ],
+        "budget_used": 3685,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 15,
+        "sample_id": "qasper_f27a64d129091a6c8973c001ff789b8f68955b8ff0ae70af",
+        "question": "What datasets are used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 16335,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5829576849937439,
+        "elapsed": 1.15,
+        "answer": "unknown",
+        "ground_truths": [
+          "Energy with accuracy of 0.538",
+          "Energy"
+        ],
+        "budget_used": 16335,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 16,
+        "sample_id": "qasper_c47ca982b6c4681c4741d4708801fa79a3e1cab17d0a2c4a",
+        "question": "Which stock market sector achieved the best performance?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6129,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5738842487335205,
+        "elapsed": 0.62,
+        "answer": "Transformer, RNMT, PBSMT, M2M",
+        "ground_truths": [
+          "RNN-based NMT model, Transformer-NMT"
+        ],
+        "budget_used": 6129,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 17,
+        "sample_id": "qasper_1614ea21f8d039debfc655015f8133d0ef220837804ddf62",
+        "question": "what NMT models did they compare with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.4799999999999999,
+        "total_tokens": 1495,
+        "cost_efficiency": 0.3210702341137123,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.7975640892982483,
+        "elapsed": 0.25,
+        "answer": "neutral features, maximum entropy, KL divergence",
+        "ground_truths": [
+          "a regularization term associated with neutral features, the maximum entropy of class distribution regularization term, the KL divergence between reference and predicted class distribution",
+          "a regularization term associated with neutral features,  the maximum entropy of class distribution, KL divergence between reference and predicted class distribution"
+        ],
+        "budget_used": 1495,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 18,
+        "sample_id": "qasper_159a474e0a7155a2d0b984cbb5215cdc853d721605b90154",
+        "question": "What are the three regularization terms?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7328,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.209550142288208,
+        "elapsed": 0.67,
+        "answer": "Single, Sep, F-th, BG, w/o PTS",
+        "ground_truths": [
+          "SVM with unigram, bigram, and trigram features, SVM with average word embedding, SVM with average transformed word embeddings, CNN, ecurrent Convolutional Neural Networks, SVM and deep learning models with comment information",
+          "SVM with unigram, bigram, trigram features, with average word embedding, with average transformed word embeddings, CNN and RCNN, SVM, CNN, RCNN with comment information"
+        ],
+        "budget_used": 7328,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 19,
+        "sample_id": "qasper_d426a2d42f3dffc8771498ba64ed0e383b91939398e83dce",
+        "question": "What are the baselines?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 9472,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.40941333770751953,
+        "elapsed": 0.82,
+        "answer": "almost one third",
+        "ground_truths": [
+          "They decrease MAE in 0.34"
+        ],
+        "budget_used": 9472,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 20,
+        "sample_id": "qasper_680ef767fe2a990615d0bc1cb1bf5f7d23c8766209138826",
+        "question": "By how much did they improve?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.1,
+        "total_tokens": 2436,
+        "cost_efficiency": 0.041050903119868636,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3470931947231293,
+        "elapsed": 0.27,
+        "answer": "crisper head behavior and novel behaviors",
+        "ground_truths": [
+          "the attention heads in the proposed adaptively sparse Transformer can specialize more and with higher confidence",
+          "We introduce sparse attention into the Transformer architecture"
+        ],
+        "budget_used": 2436,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 21,
+        "sample_id": "qasper_8b6bf313950a892cbda035f2c7b3d8b01472ff34749f028d",
+        "question": "How does their model improve interpretability compared to softmax transformers?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 11871,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.4315914213657379,
+        "elapsed": 1.17,
+        "answer": "FD",
+        "ground_truths": [
+          " MT system on the data released by BIBREF11",
+          "Transformer base, two-pass CADec model"
+        ],
+        "budget_used": 11871,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 22,
+        "sample_id": "qasper_04af9dc96013a1bc7faecbc589f7ea5c207e92c7d9a3495e",
+        "question": "what was the baseline?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7979,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4534425735473633,
+        "elapsed": 0.79,
+        "answer": "Hits@n, Mean Rank, MRR, F1, BLEU, BLEU, METEOR, ROUGE, CIDEr, SPICE, GTD",
+        "ground_truths": [
+          "translation probabilities, Labeled Attachment Scores (LAS)",
+          "accuracy, Labeled Attachment Scores (LAS)"
+        ],
+        "budget_used": 7979,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 23,
+        "sample_id": "qasper_3b069a546d5417be546f57d02981cf5ac68b4d3d6c55624a",
+        "question": "What metrics are used for evaluation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 13355,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2916073501110077,
+        "elapsed": 0.86,
+        "answer": "unknown",
+        "ground_truths": [
+          "the model is pre-trained on CTC-based ASR task and MT task in the pre-training stage."
+        ],
+        "budget_used": 13355,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 24,
+        "sample_id": "qasper_ebd4ae480fe1596841b2132e96f40eac8437c800db8ef59e",
+        "question": "What is the attention module pretrained on?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8163,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.28510209918022156,
+        "elapsed": 0.69,
+        "answer": "style attribute words",
+        "ground_truths": [
+          "Unanswerable"
+        ],
+        "budget_used": 8163,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 25,
+        "sample_id": "qasper_036bfbdbfff8294f59afd5860663bbb4349924c9853b2151",
+        "question": "What kind of stylistic features are obtained?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.6666666666666666,
+        "total_tokens": 6223,
+        "cost_efficiency": 0.10712946595961219,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.7726917862892151,
+        "elapsed": 0.53,
+        "answer": "bidirectional LSTM",
+        "ground_truths": [
+          "LSTM",
+          "LSTM"
+        ],
+        "budget_used": 6223,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 26,
+        "sample_id": "qasper_8595332098adaabcfd8ae199f754a9b06cdde08cdd4cc64a",
+        "question": "What architecture does the encoder have?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 2687,
+        "cost_efficiency": 0.3721622627465575,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9807444214820862,
+        "elapsed": 0.23,
+        "answer": "yes",
+        "ground_truths": [
+          "Unanswerable",
+          "Yes"
+        ],
+        "budget_used": 2687,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 27,
+        "sample_id": "qasper_3ca65b23b3cb316653709b469b4a9b42b790e0350c76ae1a",
+        "question": "Is WordNet useful for taxonomic reasoning for this task?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5066,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2945062220096588,
+        "elapsed": 0.55,
+        "answer": "BIBREF37, BIBREF38",
+        "ground_truths": [
+          "Unanswerable",
+          "LF-MMI Attention\nSeq2Seq \nRNN-T \nChar E2E LF-MMI \nPhone E2E LF-MMI \nCTC + Gram-CTC"
+        ],
+        "budget_used": 5066,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 28,
+        "sample_id": "qasper_39352d304bd452de69fcc492ad458b72614e329b4509eb48",
+        "question": "what were the baselines?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1668,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3684464395046234,
+        "elapsed": 0.25,
+        "answer": "153,209",
+        "ground_truths": [
+          "22,880 users",
+          "20,000"
+        ],
+        "budget_used": 1668,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 29,
+        "sample_id": "qasper_18576b9ee9994a46dc0c7d916a009ff6d0964991541010ee",
+        "question": "How many users do they look at?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.20689655172413796,
+        "total_tokens": 7966,
+        "cost_efficiency": 0.025972451886032883,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6592108011245728,
+        "elapsed": 0.72,
+        "answer": "Hits@n, Mean Rank, MRR, F1-score, BLEU, SPICE, GTD",
+        "ground_truths": [
+          "Byte-Pair Encoding perplexity  (BPE PPL),\nBLEU-1,\nBLEU-4,\nROUGE-L,\npercentage of distinct unigram (D-1),\npercentage of distinct bigrams(D-2),\nuser matching accuracy(UMA),\nMean Reciprocal Rank(MRR)\nPairwise preference over baseline(PP)",
+          "BLEU-1/4 and ROUGE-L, likelihood of generated recipes using identical input specifications but conditioned on ten different user profiles, user matching accuracy (UMA), Mean Reciprocal Rank (MRR), neural scoring model from BIBREF33 to measure recipe-level coherence",
+          " Distinct-1/2, UMA = User Matching Accuracy, MRR\n= Mean Reciprocal Rank, PP = Pairwise preference over baseline (evaluated for 310 recipe pairs per model)"
+        ],
+        "budget_used": 7966,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 30,
+        "sample_id": "qasper_86c75d2a9157cb601a49f8424fa1e6e90fcd724132490bbd",
+        "question": "What metrics are used for evaluation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7267,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2327117770910263,
+        "elapsed": 0.61,
+        "answer": "personal attack, racism, sexism",
+        "ground_truths": [
+          "(1) the time the patient has been experiencing the symptom, (2) activities that trigger the symptom (to occur or worsen), (3) the extent of seriousness, (4) the frequency occurrence of the symptom, and (5) the location of symptom, No Answer",
+          "the time the patient has been experiencing the symptom, activities that trigger the symptom, the extent of seriousness, the frequency occurrence of the symptom, the location of symptom, 9 symptoms"
+        ],
+        "budget_used": 7267,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 31,
+        "sample_id": "qasper_b72f9154e71c03d0403e06e50063325961ea2ad27c245763",
+        "question": "What labels do they create on their dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 12672,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.33496326208114624,
+        "elapsed": 0.93,
+        "answer": "100, 500, and 1000 files",
+        "ground_truths": [
+          "57,505 sentences",
+          "57,505 sentences"
+        ],
+        "budget_used": 12672,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 32,
+        "sample_id": "qasper_2ecd2808617740f222a4e2f3b2df546da046d876b1580952",
+        "question": "How much data is needed to train the task-specific encoder?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.1111111111111111,
+        "total_tokens": 8309,
+        "cost_efficiency": 0.013372380684933337,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4621056914329529,
+        "elapsed": 0.67,
+        "answer": "Machine Reading Comprehension and Paraphrase Identification",
+        "ground_truths": [
+          "four machine translation tasks: German -> English, Japanese -> English, Romanian -> English, English -> German",
+          " four machine translation tasks, IWSLT 2017 German $\\rightarrow $ English BIBREF27, KFTT Japanese $\\rightarrow $ English BIBREF28, WMT 2016 Romanian $\\rightarrow $ English BIBREF29, WMT 2014 English $\\rightarrow $ German BIBREF30"
+        ],
+        "budget_used": 8309,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 33,
+        "sample_id": "qasper_11be2f14f540e957e9797cc962203b8186ca10561228f81f",
+        "question": "What tasks are used for evaluation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 13259,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.40544894337654114,
+        "elapsed": 1.07,
+        "answer": "unknown",
+        "ground_truths": [
+          "5 percent points.",
+          "0.05 F1"
+        ],
+        "budget_used": 13259,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 34,
+        "sample_id": "qasper_bfc5d4d72997fdcc0107cd5cab9b9718777c43b86be45eb2",
+        "question": "What is the improvement in performance for Estonian in the NER task?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 16770,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.6730062961578369,
+        "elapsed": 1.33,
+        "answer": "unknown",
+        "ground_truths": [
+          "Unanswerable"
+        ],
+        "budget_used": 16770,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 35,
+        "sample_id": "qasper_65f7bdb541fd6f01fe866dcf694891f92533186085fcba20",
+        "question": "What background do they have?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4645,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.45287349820137024,
+        "elapsed": 0.49,
+        "answer": "supervised",
+        "ground_truths": [
+          "No",
+          "No"
+        ],
+        "budget_used": 4645,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 36,
+        "sample_id": "qasper_091b4028a3b5e9d8248c58f17a62fd16c878da69693cfbfb",
+        "question": "LDA is an unsupervised method; is this paper introducing an unsupervised approach to spam detection?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4012,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.31026896834373474,
+        "elapsed": 0.29,
+        "answer": "Russian and Polish",
+        "ground_truths": [
+          "Nguni languages (zul, xho, nbl, ssw), Sotho languages (nso, sot, tsn)",
+          "The Nguni languages are similar to each other, The same is true of the Sotho languages"
+        ],
+        "budget_used": 4012,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 37,
+        "sample_id": "qasper_93004cdb0e6d24f5de0568ed952fd50655e42900dc9dbfdb",
+        "question": "Which languages are similar to each other?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7131,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.24512317776679993,
+        "elapsed": 0.76,
+        "answer": "fastText",
+        "ground_truths": [
+          "Unidirectional LSTM networks with 2, 6, 7, 8, and  9 layers."
+        ],
+        "budget_used": 7131,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 38,
+        "sample_id": "qasper_3598040772b4950e6241b50125f7ab7038a8149060e3c381",
+        "question": "which lstm models did they compare with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 12916,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.266863077878952,
+        "elapsed": 1.1,
+        "answer": "1.5 million comments",
+        "ground_truths": [
+          "a sample of  29,794 wikipedia articles and 2,794 arXiv papers "
+        ],
+        "budget_used": 12916,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 39,
+        "sample_id": "qasper_ecf37304ab84334d46491b0bd3d8bdc7cda33d54a15870f0",
+        "question": "How large is their data set?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1718,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.35519883036613464,
+        "elapsed": 0.22,
+        "answer": "crowd-sourcing experiments",
+        "ground_truths": [
+          "50 human annotators ranked a random sample of 100 translations by Adequacy, Fluency and overall ranking on a 5-point scale.",
+          "adequacy, precision and ranking values"
+        ],
+        "budget_used": 1718,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 40,
+        "sample_id": "qasper_1a1daeb5809cde7c7131d972f42ee43654a378c78d5182c8",
+        "question": "How were the human judgements assembled?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 3700,
+        "cost_efficiency": 0.2702702702702703,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9807444214820862,
+        "elapsed": 0.27,
+        "answer": "yes",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 3700,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 41,
+        "sample_id": "qasper_d1d93cefe6e2c643ecf128643f9362e3fa137ff54253a3ec",
+        "question": "Do they test their framework performance on commonly used language pairs, such as English-to-German?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.13043478260869565,
+        "total_tokens": 27182,
+        "cost_efficiency": 0.004798571944989171,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5488011837005615,
+        "elapsed": 1.7,
+        "answer": "retention rate and accuracy",
+        "ground_truths": [
+          "by training an autocomplete system on 500K randomly sampled sentences from Yelp reviews",
+          "efficiency of a communication scheme $(q_{\\alpha },p_{\\beta })$ by the retention rate of tokens, which is measured as the fraction of tokens that are kept in the keywords, accuracy of a scheme is measured as the fraction of sentences generated by greedily decoding the model that exactly matches the target sentence"
+        ],
+        "budget_used": 27182,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 42,
+        "sample_id": "qasper_92da01e7242f30f5266e431b4269fee1b0ca5fcc23aee095",
+        "question": "How are models evaluated in this human-machine communication game?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8723,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3366992771625519,
+        "elapsed": 0.69,
+        "answer": "Earth Movers Distance",
+        "ground_truths": [
+          "Precision, Recall, F-measure, accuracy",
+          "Precision, Recall and F-measure"
+        ],
+        "budget_used": 8723,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 43,
+        "sample_id": "qasper_b5f62b7acf975c5454df077adf727c1bcc62985be5e5a660",
+        "question": "What evaluation metrics are looked at for classification tasks?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.15,
+        "total_tokens": 8212,
+        "cost_efficiency": 0.01826595226497808,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.49593180418014526,
+        "elapsed": 0.63,
+        "answer": "source and target domains",
+        "ground_truths": [
+          "Book, electronics, beauty, music, IMDB, Yelp, cell phone, baby, DVDs, kitchen",
+          "we use set 1 of the source domain as the only source with sentiment label information during training, and we evaluate the trained model on set 1 of the target domain, Book (BK), Electronics (E), Beauty (BT), and Music (M)"
+        ],
+        "budget_used": 8212,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 44,
+        "sample_id": "qasper_c92d96ed55bc5dcd92f963d3c5d26e52661b74e71090f24a",
+        "question": "What are the source and target domains?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 9771,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3805425763130188,
+        "elapsed": 0.7,
+        "answer": "stacked LSTMs",
+        "ground_truths": [
+          "Variational LSTM, CharCNN, Pointer Sentinel-LSTM, RHN, NAS Cell, SRU, QRNN, RAN, 4-layer skip-connection LSTM, AWD-LSTM, Quantized LSTM"
+        ],
+        "budget_used": 9771,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 45,
+        "sample_id": "qasper_eeab2b9167f294f68d3058752acc01e1145eb7d89437d5c4",
+        "question": "what previous RNN models do they compare with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.3,
+        "total_tokens": 2158,
+        "cost_efficiency": 0.13901760889712697,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.675962507724762,
+        "elapsed": 0.36,
+        "answer": "Embedding, RNN, CNN, Transformer, Attention, Dropout, Layer Norm, Batch Norm, Focal Loss",
+        "ground_truths": [
+          "Embedding Layer, Neural Network Layers, Loss Function, Metrics",
+          "Embedding Layer, Neural Network Layers, Loss Function, Metrics"
+        ],
+        "budget_used": 2158,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 46,
+        "sample_id": "qasper_d5280384a4496ef3358dc45dc0199b9198bd0d927be302ef",
+        "question": "What neural network modules are included in NeuronBlocks?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5573,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 5,
+        "semantic_similarity": 0.3132507801055908,
+        "elapsed": 1.71,
+        "answer": "unknown",
+        "ground_truths": [
+          "the Carnegie Mellon Pronouncing Dictionary BIBREF12, the multilingual pronunciation corpus collected by deri2016grapheme , ranscriptions extracted from Wiktionary",
+          "multilingual pronunciation corpus collected by deri2016grapheme"
+        ],
+        "budget_used": 5573,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 47,
+        "sample_id": "qasper_0b90a0a4b2cdceda62a9e2b165f0cfa1a34d34d800a46086",
+        "question": "what datasets did they use?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5066,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.30207911133766174,
+        "elapsed": 0.52,
+        "answer": "BIBREF37, BIBREF38",
+        "ground_truths": [
+          "varied from Maximum Entropy Classifiers (BIBREF4) to Support Vector Machines (BIBREF5,BIBREF6,BIBREF7,BIBREF8), Recursive Neural Networks (BIBREF9,BIBREF10), Convolutional Neural Networks (BIBREF11) and most recently transfer learning-based architectures like Bidirectional Encoder Representation from Transformers (BERT) (BIBREF12)"
+        ],
+        "budget_used": 5066,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 48,
+        "sample_id": "qasper_c9d48df129798d2aed0161fa805a289e5f75306af3e22336",
+        "question": "What were the baselines?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.28571428571428575,
+        "total_tokens": 18382,
+        "cost_efficiency": 0.015543155571444117,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.712384045124054,
+        "elapsed": 1.41,
+        "answer": "English, Chinese, and Korean",
+        "ground_truths": [
+          "English\nFrench\nSpanish\nGerman\nGreek\nBulgarian\nRussian\nTurkish\nArabic\nVietnamese\nThai\nChinese\nHindi\nSwahili\nUrdu\nFinnish",
+          "English, Spanish, Finnish"
+        ],
+        "budget_used": 18382,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 49,
+        "sample_id": "qasper_443d051a54d96c296d9135dad3794d09f89ff91d6433d092",
+        "question": "What are the languages they use in their experiment?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1186,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.39914199709892273,
+        "elapsed": 0.23,
+        "answer": "benchmark tasks in the science domain",
+        "ground_truths": [
+          "None"
+        ],
+        "budget_used": 1186,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 50,
+        "sample_id": "qasper_c2df5ec4b6b7dd1c56e05d6b3c0e244d0c44d68f117caf0e",
+        "question": "What other tasks do they test their method on?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 2885,
+        "cost_efficiency": 0.3466204506065858,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9807444214820862,
+        "elapsed": 0.24,
+        "answer": "yes",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 2885,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 51,
+        "sample_id": "qasper_e0a92574e7c31adb9146851dcc95729b585305d15cf491d4",
+        "question": "Do they use pretrained embeddings?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8543,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5679180026054382,
+        "elapsed": 0.59,
+        "answer": "yes",
+        "ground_truths": [
+          "No",
+          "No"
+        ],
+        "budget_used": 8543,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 52,
+        "sample_id": "qasper_f545e80cf01375e891406755e35019032cb4b7621338b707",
+        "question": "Was PolyReponse evaluated against some baseline?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2444,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.43454861640930176,
+        "elapsed": 0.24,
+        "answer": "LIWC analysis",
+        "ground_truths": [
+          "using the Meaning Extraction Method",
+          "Unanswerable"
+        ],
+        "budget_used": 2444,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 53,
+        "sample_id": "qasper_43ffd7775c3b4a541e227c120bffcc7c7b31fb184ba94d69",
+        "question": "How do they obtain psychological dimensions of people?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 3735,
+        "cost_efficiency": 0.2677376171352075,
+        "recursion_depth": 1,
+        "semantic_similarity": 1.0000001192092896,
+        "elapsed": 0.34,
+        "answer": "claim, premise, backing, rebuttal, refutation",
+        "ground_truths": [
+          "claim, premise, backing, rebuttal, and refutation",
+          "claim, premise, backing, rebuttal, refutation"
+        ],
+        "budget_used": 3735,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 54,
+        "sample_id": "qasper_90b2dc5aba0e95b2f541da4efa36c414b93bb33d56f2c31e",
+        "question": "What argument components do the ML methods aim to identify?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8670,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6730062961578369,
+        "elapsed": 0.71,
+        "answer": "unknown",
+        "ground_truths": [
+          "Unanswerable",
+          "Answer with content missing: (Parent subsections) combine precisions for n-gram orders 1-4"
+        ],
+        "budget_used": 8670,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 55,
+        "sample_id": "qasper_7e339da53449dbd58a1e815d55e440e712af6a1950f342b7",
+        "question": "Ngrams of which length are aligned using PARENT?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.22222222222222224,
+        "total_tokens": 2928,
+        "cost_efficiency": 0.0758955676988464,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.6932628154754639,
+        "elapsed": 0.27,
+        "answer": "1,000 tweets",
+        "ground_truths": [
+          "1,873 Twitter conversation threads, roughly 14k tweets",
+          "1,873 Twitter conversation threads, roughly 14k tweets"
+        ],
+        "budget_used": 2928,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 56,
+        "sample_id": "qasper_a3aadf47eb153a70559416ba375c57883aec1538a2b17fb5",
+        "question": "How large is the Twitter dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7682,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.24458351731300354,
+        "elapsed": 0.77,
+        "answer": "unknown",
+        "ground_truths": [
+          "Chinese Mandarin, Welsh, English, Estonian, Finnish, French, Hebrew, Polish, Russian, Spanish, Kiswahili, Yue Chinese",
+          "Chinese Mandarin, Welsh, English, Estonian, Finnish, French, Hebrew, Polish, Russian, Spanish, Kiswahili, Yue Chinese"
+        ],
+        "budget_used": 7682,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 57,
+        "sample_id": "qasper_388c857ed1b4175e114a0ce9f3489766797a32cd183f10ff",
+        "question": "What are the 12 languages covered?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8195,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3675891160964966,
+        "elapsed": 0.68,
+        "answer": "Quora, Bing People Also Ask",
+        "ground_truths": [
+          " `Conversations Gone Awry' dataset, subreddit ChangeMyView",
+          "An expanded version of the existing 'Conversations Gone Awry' dataset and the ChangeMyView dataset, a subreddit whose only annotation is whether the conversation required action by the Reddit moderators. "
+        ],
+        "budget_used": 8195,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 58,
+        "sample_id": "qasper_2589b46ee58a7600e17fa89a0d4fffd9a0faf1df49b3c035",
+        "question": "What are two datasets model is applied to?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2429,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5679180026054382,
+        "elapsed": 0.23,
+        "answer": "yes",
+        "ground_truths": [
+          "No",
+          "No"
+        ],
+        "budget_used": 2429,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 59,
+        "sample_id": "qasper_4c9552eec5c238657f8ed5237bf66067d3fdda2409a903b6",
+        "question": "Were any of the pipeline components based on deep learning models?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6777,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.300042986869812,
+        "elapsed": 0.67,
+        "answer": "crowd-sourcing experiments",
+        "ground_truths": [
+          "Validated transcripts were sent to professional translators., various sanity checks to the translations,  sanity check the overlaps of train, development and test sets",
+          "computed sentence-level BLEU, We manually inspected examples where the source transcript was identical to the translation, measured the perplexity of the translations, computed the ratio of English characters in the translations, calculate similarity scores between transcripts and translations"
+        ],
+        "budget_used": 6777,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 60,
+        "sample_id": "qasper_bee3efb92996570d990ab04bfdf054835ef720b9dd1c6f5a",
+        "question": "How is the quality of the data empirically evaluated? "
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5447,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.42762506008148193,
+        "elapsed": 0.57,
+        "answer": "concatenate final encoding vectors",
+        "ground_truths": [
+          "combines the information from these sources using a feed-forward neural model",
+          "encodes the information from audio and text sequences using dual RNNs and then combines the information from these sources using a feed-forward neural model"
+        ],
+        "budget_used": 5447,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 61,
+        "sample_id": "qasper_7e2663bb13493e18205f6aab469fee8b2a9df281a0ba0e2a",
+        "question": "How do they combine audio and text sequences in their RNN?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4942,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3180605471134186,
+        "elapsed": 0.55,
+        "answer": "18%",
+        "ground_truths": [
+          "For the WikiLarge dataset, the improvement over baseline NMT is 2.11 BLEU, 1.7 FKGL and 1.07 SARI.\nFor the WikiSmall dataset, the improvement over baseline NMT is  8.37 BLEU.",
+          "6.37 BLEU"
+        ],
+        "budget_used": 4942,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 62,
+        "sample_id": "qasper_6b9d0c1e63714067fc0b54c024dc065e63f64cbaf44ab4d0",
+        "question": "by how much did their model improve?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1143,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3711569905281067,
+        "elapsed": 0.21,
+        "answer": "12",
+        "ground_truths": [
+          "Unanswerable",
+          "Unanswerable"
+        ],
+        "budget_used": 1143,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 63,
+        "sample_id": "qasper_ea58638e132307bb3f2c24abeb0e2d07eaf162e3e1d12b57",
+        "question": "how many humans evaluated the results?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.625,
+        "total_tokens": 1571,
+        "cost_efficiency": 0.3978357733927435,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.7687193155288696,
+        "elapsed": 0.26,
+        "answer": "retweeted more than 1000 times",
+        "ground_truths": [
+          "Viral tweets are the ones that are retweeted more than 1000 times",
+          "those that contain a high number of retweets"
+        ],
+        "budget_used": 1571,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 64,
+        "sample_id": "qasper_51cd01004f7bc29798a9671b991c5223ada1d40ccb8141e0",
+        "question": "What is their definition of tweets going viral?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5209,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6310153603553772,
+        "elapsed": 0.62,
+        "answer": "biLSTM network",
+        "ground_truths": [
+          "BERT"
+        ],
+        "budget_used": 5209,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 65,
+        "sample_id": "qasper_3dd2d62c046f3b559c34003f570ed35211000500b8f0145f",
+        "question": "Which basic neural architecture perform best by itself?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2793,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.48634397983551025,
+        "elapsed": 0.48,
+        "answer": "WordNet and Dictionary",
+        "ground_truths": [
+          "Android application"
+        ],
+        "budget_used": 2793,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 66,
+        "sample_id": "qasper_d230ce079b2e4ecf5d9a987fb750dcbc319a537bdcfcc3d4",
+        "question": "what is the source of the data?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.4444444444444445,
+        "total_tokens": 3978,
+        "cost_efficiency": 0.11172560192168036,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.870418131351471,
+        "elapsed": 0.31,
+        "answer": "Logistic Regression and Deep Learning",
+        "ground_truths": [
+          "Logistic Regression, neural networks"
+        ],
+        "budget_used": 3978,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 67,
+        "sample_id": "qasper_89a4fd3fce6114c3401790c6f9b5243fda094597657f348a",
+        "question": "What machine learning and deep learning methods are used for RQE?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7038,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.47153323888778687,
+        "elapsed": 0.72,
+        "answer": "HotpotQA, low",
+        "ground_truths": [
+          "Social Honeypot dataset (public) and Weibo dataset (self-collected); yes",
+          "Social Honeypot, which is not of high quality"
+        ],
+        "budget_used": 7038,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 68,
+        "sample_id": "qasper_9c46084d667b60a92a3cebfb8fa56436fa1497668ce2af56",
+        "question": "What is the benchmark dataset and is its quality high?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.4,
+        "total_tokens": 7646,
+        "cost_efficiency": 0.052314935914203504,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.7071957588195801,
+        "elapsed": 0.64,
+        "answer": "two unidirectional LSTM layers",
+        "ground_truths": [
+          "LSTM",
+          "LSTM"
+        ],
+        "budget_used": 7646,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 69,
+        "sample_id": "qasper_f755dcbd288905ec07a63f18ddee7ed22103c45e887a091e",
+        "question": "What architecture does the decoder have?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 27997,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5137359499931335,
+        "elapsed": 1.75,
+        "answer": "No",
+        "ground_truths": [
+          "Unanswerable",
+          "Unanswerable"
+        ],
+        "budget_used": 27997,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 70,
+        "sample_id": "qasper_db4afd55783aaf6d069c5228152492cf0804e9cf310cb238",
+        "question": "Do they report results only on English data?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10408,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.17210541665554047,
+        "elapsed": 0.79,
+        "answer": "BertSumExt",
+        "ground_truths": [
+          "For SLC task, the \"ltuorp\" team  has the best performing  model (0.6323/0.6028/0.6649 for F1/P/R  respectively) and for FLC task the \"newspeak\" team  has the best performing  model (0.2488/0.2863/0.2201 for F1/P/R respectively)."
+        ],
+        "budget_used": 10408,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 71,
+        "sample_id": "qasper_d25cf05e9fda9bdadb01c26a57122079766a565269fac749",
+        "question": "What is best performing model among author's submissions, what performance it had?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5122,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4667693078517914,
+        "elapsed": 0.74,
+        "answer": "unknown",
+        "ground_truths": [
+          "pivot-based translation relying on a helping language BIBREF10, nduction of phrase tables from monolingual data BIBREF14 , attentional RNN-based model (RNMT) BIBREF2, Transformer model BIBREF18, bi-directional model BIBREF11, multi-to-multi (M2M) model BIBREF8, back-translation BIBREF17",
+          "M2M Transformer"
+        ],
+        "budget_used": 5122,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 72,
+        "sample_id": "qasper_f55efaaee938369fc4be8a430e531c164168be643b3cfe57",
+        "question": "what was the baseline?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1873,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3052077889442444,
+        "elapsed": 0.23,
+        "answer": "100%",
+        "ground_truths": [
+          "0.7033",
+          "0.7033"
+        ],
+        "budget_used": 1873,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 73,
+        "sample_id": "qasper_6ceab4edd1d0e37d217958e7e962697124ccb6a4f449f4af",
+        "question": "What was their highest recall score?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.4,
+        "total_tokens": 6231,
+        "cost_efficiency": 0.06419515326592842,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.7020765542984009,
+        "elapsed": 0.6,
+        "answer": "skip-gram, cbow, GloVe",
+        "ground_truths": [
+          "Skip\u2013gram, CBOW",
+          "integrated vector-res, vector-faith, Skip\u2013gram, CBOW"
+        ],
+        "budget_used": 6231,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 74,
+        "sample_id": "qasper_710f7452388fe5d22e2329697dbc4fa17d2c9a53daedafa6",
+        "question": "What embedding techniques are explored in the paper?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3032,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3792092502117157,
+        "elapsed": 0.24,
+        "answer": "bilingual dictionary",
+        "ground_truths": [
+          "Unanswerable",
+          "CFILT-preorder system"
+        ],
+        "budget_used": 3032,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 75,
+        "sample_id": "qasper_d7fcca67f5487a55282f8217e4f05bc54ee67e2ddb578e73",
+        "question": "How do they match words before reordering them?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 3587,
+        "cost_efficiency": 0.2787844995818233,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9807444214820862,
+        "elapsed": 0.27,
+        "answer": "yes",
+        "ground_truths": [
+          "Yes"
+        ],
+        "budget_used": 3587,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 76,
+        "sample_id": "qasper_901f735b1582acacb606002ab77c6c7a3fe6017d38349aa2",
+        "question": "Does the paper explore extraction from electronic health records?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2009,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.4229293465614319,
+        "elapsed": 0.23,
+        "answer": "five medical experts",
+        "ground_truths": [
+          "Individuals with legal training",
+          "Yes"
+        ],
+        "budget_used": 2009,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 77,
+        "sample_id": "qasper_17a2b96e126ab914e1179b4794d18513627ade82d5c35554",
+        "question": "Who were the experts used for annotation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1983,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5905283093452454,
+        "elapsed": 0.26,
+        "answer": "CNN-RNN and seq2seq",
+        "ground_truths": [
+          "generating a poem from images we use an existing actor-critic architecture, various types of sequence to sequence models"
+        ],
+        "budget_used": 1983,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 78,
+        "sample_id": "qasper_6eec5b0ef38f64f6a545677f730b4ea1c980db6d380de966",
+        "question": "What models are used for painting embedding and what for language style transfer?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 4909,
+        "cost_efficiency": 0.20370747606437156,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.9232779145240784,
+        "elapsed": 0.5,
+        "answer": "Transformer layer",
+        "ground_truths": [
+          "Transformer over BERT (ToBERT)",
+          "The transformer layer"
+        ],
+        "budget_used": 4909,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 79,
+        "sample_id": "qasper_d696cd0b146419d53d72071d8b8949fc562ea4addb87eb96",
+        "question": "On top of BERT does the RNN layer work better or the transformer layer?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 2264,
+        "cost_efficiency": 0.4416961130742049,
+        "recursion_depth": 1,
+        "semantic_similarity": 1.0,
+        "elapsed": 0.22,
+        "answer": "Yes",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 2264,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 80,
+        "sample_id": "qasper_04174ea6c9849bfa946452cdbc20fc0c4ff9d27596099dcc",
+        "question": "Do the authors hypothesize that humans' robustness to noise is due to their general knowledge?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.888888888888889,
+        "total_tokens": 3024,
+        "cost_efficiency": 0.29394473838918284,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9752301573753357,
+        "elapsed": 0.28,
+        "answer": "personal attack, racism, sexism",
+        "ground_truths": [
+          "personal attack, racism, and sexism",
+          "racism, sexism, personal attack, not specifically about any single topic"
+        ],
+        "budget_used": 3024,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 81,
+        "sample_id": "qasper_b805e336d2e8cce895100cfde3a536e632ddd5296ddece21",
+        "question": "What cyberbulling topics did they address?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8341,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2984119653701782,
+        "elapsed": 0.61,
+        "answer": "hierarchical LSTM",
+        "ground_truths": [
+          "They use two independent convolutional and max-pooling layers on (1) a combination of the left context, the left entity and the middle context; and (2) a combination of the middle context, the right entity and the right context. They concatenated the two results after pooling to get the new context representation."
+        ],
+        "budget_used": 8341,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 82,
+        "sample_id": "qasper_06baf6c4ae0f97a3131aa06bfa2b4878bd99ef96659cbf9c",
+        "question": "How do they obtain the new context represetation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 9233,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5273938775062561,
+        "elapsed": 0.65,
+        "answer": "five",
+        "ground_truths": [
+          "OurNepali contains 3 different types of entities, ILPRL contains 4 different types of entities",
+          "three"
+        ],
+        "budget_used": 9233,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 83,
+        "sample_id": "qasper_ac6538e9c173ba7b453d6bf62480d56eb3761b5f6f73c328",
+        "question": "How many different types of entities exist in the dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5007,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.23213496804237366,
+        "elapsed": 0.53,
+        "answer": "approximately 96%",
+        "ground_truths": [
+          "improvement when the difficult subset with expert annotations is mixed with the remaining crowd annotation is 3.5 F1 score, much larger than when a random set of expert annotations are added"
+        ],
+        "budget_used": 5007,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 84,
+        "sample_id": "qasper_8f650cd8021e553a4106d292af9908f29595f88fc39385b2",
+        "question": "How much higher quality is the resulting annotated data?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.22222222222222224,
+        "total_tokens": 7357,
+        "cost_efficiency": 0.030205548759307085,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5788190960884094,
+        "elapsed": 0.63,
+        "answer": "65% men, 33% women",
+        "ground_truths": [
+          "Women represent 33.16% of the speakers"
+        ],
+        "budget_used": 7357,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 85,
+        "sample_id": "qasper_07484380079dcec47eb573ab62eaff39a1a44b32006ec74e",
+        "question": "How big is imbalance in analyzed corpora?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6408,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.41832709312438965,
+        "elapsed": 0.56,
+        "answer": "ARC",
+        "ground_truths": [
+          "the English-German dataset"
+        ],
+        "budget_used": 6408,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 86,
+        "sample_id": "qasper_65e11f98300887fc3b0d3912db406f8d8825d3f61c7a12a2",
+        "question": "What dataset does this approach achieve state of the art results on?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4116,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.23609553277492523,
+        "elapsed": 0.49,
+        "answer": "GE-FL",
+        "ground_truths": [
+          "Baseline models are:\n- Chen et al., 2015a\n- Chen et al., 2015b\n- Liu et al., 2016\n- Cai and Zhao, 2016\n- Cai et al., 2017\n- Zhou et al., 2017\n- Ma et al., 2018\n- Wang et al., 2019"
+        ],
+        "budget_used": 4116,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 87,
+        "sample_id": "qasper_4f6f6dfa672ed697a94d1d1ee528e50645f01f568707b0b5",
+        "question": "What are strong baselines model is compared to?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1832,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.7815197706222534,
+        "elapsed": 0.25,
+        "answer": "LogisticRegression, CNN, BERT",
+        "ground_truths": [
+          "probabilistic model",
+          "Logistic Regression, Multilayer Perceptron"
+        ],
+        "budget_used": 1832,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 88,
+        "sample_id": "qasper_4a244628cbffa02d2240d412aeeed45c53fec95e66595a00",
+        "question": "What type of classifiers are used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1053,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.2820439636707306,
+        "elapsed": 0.2,
+        "answer": "NeuronBlocks",
+        "ground_truths": [
+          "BIBREF17, BIBREF18, TensiStrength BIBREF13, TwitterNLP BIBREF6, BIBREF19, CogComp-NLP BIBREF20, Stanford NLP NER BIBREF21",
+          "BIBREF23, BIBREF17, BIBREF18, BIBREF19, BIBREF24, BIBREF25, BIBREF26"
+        ],
+        "budget_used": 1053,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 89,
+        "sample_id": "qasper_4f1d5a7b6c42269c845959f8a8d7ef95cb7e0c122c9a721c",
+        "question": "Which toolkits do they use?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8077,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4512769281864166,
+        "elapsed": 0.97,
+        "answer": "SNLI, multiNLI, Quora, Clinical-QE, SemEval-cQA",
+        "ground_truths": [
+          "SQuAD",
+          "SQuAD"
+        ],
+        "budget_used": 8077,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 90,
+        "sample_id": "qasper_5f7af98db66df4388108e26cde4781423ca2580bb48de4fa",
+        "question": "On what datasets are experiments performed?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4728,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.355914443731308,
+        "elapsed": 0.58,
+        "answer": "parallel training",
+        "ground_truths": [
+          "BOW-Tags, BOW-KL(Tags), BOW-All, GloVe"
+        ],
+        "budget_used": 4728,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 91,
+        "sample_id": "qasper_a80067307d72e349f14a1f6765d914acf0b43764afe77ab7",
+        "question": "what are the existing approaches?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 2173,
+        "cost_efficiency": 0.4601932811780948,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9807444214820862,
+        "elapsed": 0.22,
+        "answer": "yes",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 2173,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 92,
+        "sample_id": "qasper_f3aba3579b9e3373ce708f10b33510d6a198c3bae58c5ad7",
+        "question": "Do they use attention?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3146,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.42246538400650024,
+        "elapsed": 0.39,
+        "answer": "SNLI, MultiNLI, Quora, Clinical-QE, SemEval-cQA, CHQ-FAQ",
+        "ground_truths": [
+          "CSAT dataset, 20 newsgroups, Fisher Phase 1 corpus",
+          "CSAT dataset , 20 newsgroups, Fisher Phase 1 corpus"
+        ],
+        "budget_used": 3146,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 93,
+        "sample_id": "qasper_466bd29bcab1cdfdef327777808236bd2677e2a54414a32a",
+        "question": "What datasets did they use for evaluation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.25,
+        "total_tokens": 1637,
+        "cost_efficiency": 0.1527183872938302,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.48386701941490173,
+        "elapsed": 0.22,
+        "answer": "Affective Text dataset",
+        "ground_truths": [
+          "the IMDb movie review dataset BIBREF17",
+          "IMDb movie review"
+        ],
+        "budget_used": 1637,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 94,
+        "sample_id": "qasper_e7efd3969adf95459805233e580d6e0c7539a4de09b4441e",
+        "question": "What sentiment classification dataset is used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8935,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5111536383628845,
+        "elapsed": 0.72,
+        "answer": "unknown",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 8935,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 95,
+        "sample_id": "qasper_6a78dbe4f8e30d35c13ea1f80e52df286f9e1f664f9c3d98",
+        "question": "Were any of these tasks evaluated in any previous work?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 8068,
+        "cost_efficiency": 0.12394645513138323,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.9768953919410706,
+        "elapsed": 0.66,
+        "answer": "no",
+        "ground_truths": [
+          "No"
+        ],
+        "budget_used": 8068,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 96,
+        "sample_id": "qasper_188fe9331293312465b4564e11ab36dfbcb37191e62a969c",
+        "question": "Is datasets for sentiment analysis balanced?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4906,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.41953137516975403,
+        "elapsed": 0.73,
+        "answer": "Jacobian determinant is nonzero",
+        "ground_truths": [
+          "The neural projector must be invertible.",
+          "we constrain our neural projector with two requirements: (1) INLINEFORM0 and (2) INLINEFORM1 exists"
+        ],
+        "budget_used": 4906,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 97,
+        "sample_id": "qasper_0e83a6f7ee840931e1851402cc87bd34f52fe8bfa4dc1cab",
+        "question": "What is the invertibility condition?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 15807,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4895794093608856,
+        "elapsed": 1.18,
+        "answer": "unknown",
+        "ground_truths": [
+          "The resulting taxonomy of the framework is shown in Figure FIGREF10",
+          "FIGREF10"
+        ],
+        "budget_used": 15807,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 98,
+        "sample_id": "qasper_894a0e08b526f2093c854d91c680190c898ae6acbc1ba131",
+        "question": "How does proposed qualitative annotation schema looks like?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10974,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.33005478978157043,
+        "elapsed": 1.09,
+        "answer": "230k examples",
+        "ground_truths": [
+          "training set has 89,042 sentence pairs, and the test set has 100 pairs, training set contains 296,402, 2,000 for development and 359 for testing",
+          "WikiSmall  89 142 sentence pair and  WikiLarge 298 761 sentence pairs. "
+        ],
+        "budget_used": 10974,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 99,
+        "sample_id": "qasper_0ce1ee7ab0f1557704a9d7f937e6f5182c665687a3e2b0d9",
+        "question": "what are the sizes of both datasets?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7958,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2610325813293457,
+        "elapsed": 0.68,
+        "answer": "Single, Sep, F-th, BG, w/o PTS",
+        "ground_truths": [
+          "Vanilla ST baseline, encoder pre-training, in which the ST encoder is initialized from an ASR model, decoder pre-training, in which the ST decoder is initialized from an MT model, encoder-decoder pre-training, where both the encoder and decoder are pre-trained, many-to-many multi-task model where the encoders and decoders are derived from pre-trained ASR and MT models, Triangle+pre-train: BIBREF18 DBLP:conf/naacl/AnastasopoulosC18 proposed a triangle multi-task strategy for speech translation",
+          "Vanilla ST baseline, Pre-training baselines, Multi-task baselines, Many-to-many+pre-training, Triangle+pre-train",
+          "Vanilla ST baseline: The vanilla ST BIBREF9 has only a speech encoder and a decoder. It is trained from scratch on the ST-TED corpus.\n\nPre-training baselines: We conduct three pre-training baseline experiments: 1) encoder pre-training, in which the ST encoder is initialized from an ASR model; 2) decoder pre-training, in which the ST decoder is initialized from an MT model; and 3) encoder-decoder pre-training, where both the encoder and decoder are pre-trained. The ASR model has the same architecture with vanilla ST model, trained on the mixture of ST-TED and TED-LIUM2 corpus. The MT model has a text encoder and decoder with the same architecture of which in TCEN. It is first trained on WMT data (out-of-domain) and then fine-tuned on in-domain data.\n\nMulti-task baselines: We also conduct three multi-task baseline experiments including one-to-many setting, many-to-one setting, and many-to-many setting. In the first two settings, we train the model with $\\alpha _{st}=0.75$ while $\\alpha _{asr}=0.25$ or $\\alpha _{mt}=0.25$. For many-to-many setting, we use $\\alpha _{st}=0.6, \\alpha _{asr}=0.2$ and $\\alpha _{mt}=0.2$.. For MT task, we use only in-domain data.\n\nMany-to-many+pre-training: We train a many-to-many multi-task model where the encoders and decoders are derived from pre-trained ASR and MT models. "
+        ],
+        "budget_used": 7958,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 100,
+        "sample_id": "qasper_ecb62b0ffa918a2faef02edcbcab0090da78c2c6e92612d1",
+        "question": "What are the baselines?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.4,
+        "total_tokens": 13625,
+        "cost_efficiency": 0.029357798165137616,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5781111717224121,
+        "elapsed": 0.9,
+        "answer": "English, Chinese, and Korean",
+        "ground_truths": [
+          "Unanswerable",
+          "English"
+        ],
+        "budget_used": 13625,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 101,
+        "sample_id": "qasper_03ac54754b9162f6632212ca481920db17fc953e73af3a1f",
+        "question": "Which natural language(s) are studied in this paper?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5014,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.34982922673225403,
+        "elapsed": 0.6,
+        "answer": "Theano and Blocks",
+        "ground_truths": [
+          "linear SVM, bidirectional Long Short-Term-Memory (BiLSTM), Convolutional Neural Network (CNN)",
+          "linear SVM, bidirectional Long Short-Term-Memory (BiLSTM), Convolutional Neural Network (CNN)",
+          "linear SVM trained on word unigrams,  bidirectional Long Short-Term-Memory (BiLSTM),  Convolutional Neural Network (CNN) "
+        ],
+        "budget_used": 5014,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 102,
+        "sample_id": "qasper_32e71ab83380bf828bc42ff6e76f4e8ae42d356a6988a79c",
+        "question": "What models are used in the experiment?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 12040,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5556647777557373,
+        "elapsed": 1.03,
+        "answer": "unknown",
+        "ground_truths": [
+          "No"
+        ],
+        "budget_used": 12040,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 103,
+        "sample_id": "qasper_37f06d3a413beef1661730ae1049e7adccd6308032ae1fc5",
+        "question": "Do the answered questions measure for the usefulness of the answer?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1859,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5547188520431519,
+        "elapsed": 0.26,
+        "answer": "Google, Facebook, m-bert, xlm",
+        "ground_truths": [
+          "Pretrained word embeddings  were not used",
+          "GloVe, Edinburgh embeddings BIBREF14, Emoji embeddings BIBREF16"
+        ],
+        "budget_used": 1859,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 104,
+        "sample_id": "qasper_d17f6335089f3dd922f3d5400e3fc2ad1ca15202f4ac6467",
+        "question": "what pretrained word embeddings were used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.1818181818181818,
+        "total_tokens": 13274,
+        "cost_efficiency": 0.01369731669565932,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.22805605828762054,
+        "elapsed": 1.29,
+        "answer": "gains of up to 12%",
+        "ground_truths": [
+          "average recipe-level coherence scores of 1.78-1.82, human evaluators preferred personalized model outputs to baseline 63% of the time"
+        ],
+        "budget_used": 13274,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 105,
+        "sample_id": "qasper_d3dac3676da5685f20bae39814f760368752f5bd8db93500",
+        "question": "What were their results on the new dataset?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 5683,
+        "cost_efficiency": 0.17596339961288052,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.9156667590141296,
+        "elapsed": 0.55,
+        "answer": "irony accuracy and sentiment preservation",
+        "ground_truths": [
+          "irony accuracy, sentiment preservation",
+          " irony accuracy and sentiment preservation"
+        ],
+        "budget_used": 5683,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 106,
+        "sample_id": "qasper_4eb3ad14a5fbb16b03f54ef42febd2f167f8b2a9f5a26343",
+        "question": "What is the combination of rewards for reinforcement learning?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2031,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3685060739517212,
+        "elapsed": 0.51,
+        "answer": "unknown",
+        "ground_truths": [
+          "Since we do not have an end-to-end dataset, the generated English poem may not work well with Shakespeare style transfer",
+          "we do not have an end-to-end dataset, the generated English poem may not work well with Shakespeare style transfer as shown in Figure FIGREF12 for \"Starry Night\" with a low average content score"
+        ],
+        "budget_used": 2031,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 107,
+        "sample_id": "qasper_3b83a9c5c4dc7fa170724ce8378a276b8cbef90a62b13603",
+        "question": "What limitations do the authors demnostrate of their model?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4348,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.36545124650001526,
+        "elapsed": 0.56,
+        "answer": "unknown",
+        "ground_truths": [
+          "Affective Text, Fairy Tales, ISEAR",
+          " Affective Text dataset, Fairy Tales dataset, ISEAR dataset"
+        ],
+        "budget_used": 4348,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 108,
+        "sample_id": "qasper_88d89e5b02c860bd1fdac17796e2b6048a6d2b86950c4c12",
+        "question": "Which existing benchmarks did they compare to?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4109,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3193452060222626,
+        "elapsed": 0.58,
+        "answer": "statistically significant",
+        "ground_truths": [
+          "Distributions of Followers, Friends and URLs are significantly different between the set of tweets containing fake news and those non containing them, but for Favourites, Mentions, Media, Retweets and Hashtags they are not significantly different"
+        ],
+        "budget_used": 4109,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 109,
+        "sample_id": "qasper_5663b4bd81cbb6b052e49e8df64f91f4fa3146f4067b2f94",
+        "question": "What were their distribution results?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 16225,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.384477823972702,
+        "elapsed": 1.41,
+        "answer": "Twitter",
+        "ground_truths": [
+          "1,268 randomly selected tweets in the Stanford Sentiment Analysis Dataset BIBREF36, all 12,594 unique English hashtags and their associated tweets from the same Stanford dataset",
+          "Stanford Sentiment Analysis Dataset BIBREF36"
+        ],
+        "budget_used": 16225,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 110,
+        "sample_id": "qasper_3278efeb1fb7f569dfd6ef8627cdefb5955b93b612fe2902",
+        "question": "How is the dataset of hashtags sourced?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 12004,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.3352963924407959,
+        "elapsed": 1.04,
+        "answer": "over 60 accents",
+        "ground_truths": [
+          "Unanswerable",
+          "Unanswerable"
+        ],
+        "budget_used": 12004,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 111,
+        "sample_id": "qasper_06feabc1e5ca23dbfd79cbb2ea42b436c85bf6ac6a8d4b14",
+        "question": "what accents are present in the corpus?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.30769230769230765,
+        "total_tokens": 3438,
+        "cost_efficiency": 0.08949747169642457,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5269321203231812,
+        "elapsed": 0.28,
+        "answer": "context of the text",
+        "ground_truths": [
+          "Word vectors, usually in the context of others within the same class"
+        ],
+        "budget_used": 3438,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 112,
+        "sample_id": "qasper_26eccf323630722b689e91abd27fbbae0da4097e74865c33",
+        "question": "What can word subspace represent?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1444,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.1819358617067337,
+        "elapsed": 0.22,
+        "answer": "Choice-Only model",
+        "ground_truths": [
+          "For Article-Entity placement, they consider two baselines: the first one using only salience-based features, and the second baseline checks if the entity appears in the title of the article. \n\nFor Article-Section Placement, they consider two baselines: the first picks the section with the highest lexical similarity to the article, and the second one picks the most frequent section.",
+          "B1. The first baseline uses only the salience-based features by Dunietz and Gillick BIBREF11 ., B2. The second baseline assigns the value relevant to a pair INLINEFORM0 , if and only if INLINEFORM1 appears in the title of INLINEFORM2 .\n\n, S1: Pick the section from template INLINEFORM0 with the highest lexical similarity to INLINEFORM1 : S1 INLINEFORM2, S2: Place the news into the most frequent section in INLINEFORM0"
+        ],
+        "budget_used": 1444,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 113,
+        "sample_id": "qasper_8861331a4438449d0fd62132eff72f24413fab1daf990780",
+        "question": "What baseline model is used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 15557,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6730062961578369,
+        "elapsed": 1.0,
+        "answer": "unknown",
+        "ground_truths": [
+          "Yes",
+          "Unanswerable"
+        ],
+        "budget_used": 15557,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 114,
+        "sample_id": "qasper_3bb91d7f22ae15ff9fc6475233052ad0981ad7e812f7eaa7",
+        "question": "Is SemCor3.0 reflective of English language data in general?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8367,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6730062961578369,
+        "elapsed": 0.66,
+        "answer": "unknown",
+        "ground_truths": [
+          "Unanswerable",
+          "Unanswerable"
+        ],
+        "budget_used": 8367,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 115,
+        "sample_id": "qasper_e73ea6012e4dfc66d353142915ef35e7ea2c315e1566adfe",
+        "question": "How big is Augmented LibriSpeech dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8273,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.28712207078933716,
+        "elapsed": 0.84,
+        "answer": "Waseem and Davidson",
+        "ground_truths": [
+          " high-quality datasets  from SemEval-2016 \u201cSentiment Analysis in Twitter\u201d task",
+          " SemEval-2016 \u201cSentiment Analysis in Twitter\u201d"
+        ],
+        "budget_used": 8273,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 116,
+        "sample_id": "qasper_981e544c9c90888f266707622e41e2c06b1b9b8ce6af525f",
+        "question": "What dataset did they use?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2480,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.6305747032165527,
+        "elapsed": 0.25,
+        "answer": "BERT-Base",
+        "ground_truths": [
+          "small BERT",
+          "small BERT"
+        ],
+        "budget_used": 2480,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 117,
+        "sample_id": "qasper_168484fbdc83fc2e0c374e1d92ed08edca0c33669cd88a33",
+        "question": "Do they use large or small BERT?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1721,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.440421998500824,
+        "elapsed": 0.21,
+        "answer": "harder to validate",
+        "ground_truths": [
+          "No",
+          "No"
+        ],
+        "budget_used": 1721,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 118,
+        "sample_id": "qasper_a65a814bec0bd2085660d75fc5eeb39935a7cea44abab2b1",
+        "question": "Are the automatically constructed datasets subject to quality control?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 5358,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4335249662399292,
+        "elapsed": 0.5,
+        "answer": "general",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 5358,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 119,
+        "sample_id": "qasper_df3b5e07ec132472a8fc5b7f30b6ce3d942c8488a3d8ff7c",
+        "question": "Are the images from a specific domain?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2317,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.1947520673274994,
+        "elapsed": 0.3,
+        "answer": "68.8% to 71.8%",
+        "ground_truths": [
+          "Answer with content missing: (Table 3) Best author's model B-M average micro f-score is 0.409, 0.459, 0.411 on Affective, Fairy Tales and ISEAR datasets respectively. "
+        ],
+        "budget_used": 2317,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 120,
+        "sample_id": "qasper_f4aa62dcbb2bac20bc9ef1361ad811d6822f66df83f0930d",
+        "question": "What was their performance on emotion detection?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.3636363636363636,
+        "total_tokens": 10734,
+        "cost_efficiency": 0.03387706014872029,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5979238748550415,
+        "elapsed": 0.88,
+        "answer": "three tags",
+        "ground_truths": [
+          "A new tagging scheme that tags the words before and after the pun as well as the pun words.",
+          "a new tagging scheme consisting of three tags, namely { INLINEFORM0 }"
+        ],
+        "budget_used": 10734,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 121,
+        "sample_id": "qasper_c276162e5903240b254238163922fb0ef59df8b8c706790f",
+        "question": "What is the tagging scheme employed?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 1263,
+        "cost_efficiency": 0.7917656373713381,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9768953919410706,
+        "elapsed": 0.19,
+        "answer": "no",
+        "ground_truths": [
+          "No",
+          "No"
+        ],
+        "budget_used": 1263,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 122,
+        "sample_id": "qasper_b69e327bf637183397c7d975df8e1c45fa1ad9866b71e6d1",
+        "question": "Is Arabic one of the 11 languages in CoVost?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2377,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.46821528673171997,
+        "elapsed": 0.24,
+        "answer": "expected minimum correct prediction",
+        "ground_truths": [
+          "ability to accurately classify texts even when the amount of prior knowledge for different classes is unbalanced, and when the class distribution of the dataset is unbalanced",
+          "Low sensitivity to bias in prior knowledge"
+        ],
+        "budget_used": 2377,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 123,
+        "sample_id": "qasper_6f949074854fa472b5be66cc1c3cf9d2c3dfe301bd437515",
+        "question": "How do they define robustness of a model?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.7692307692307692,
+        "total_tokens": 3222,
+        "cost_efficiency": 0.23874325550303202,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.8548750281333923,
+        "elapsed": 0.31,
+        "answer": "InferSent, Universal Sentence Encoder, average GloVe",
+        "ground_truths": [
+          "GloVe, BERT, Universal Sentence Encoder, TF-IDF, InferSent",
+          "Avg. GloVe embeddings, Avg. fast-text embeddings, Avg. BERT embeddings, BERT CLS-vector, InferSent - GloVe and Universal Sentence Encoder."
+        ],
+        "budget_used": 3222,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 124,
+        "sample_id": "qasper_c509e3bda123ac08967781ad78a55a157b876e9d0aa97adc",
+        "question": "What other sentence embeddings methods are evaluated?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.23529411764705882,
+        "total_tokens": 2504,
+        "cost_efficiency": 0.09396729937981582,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.29815876483917236,
+        "elapsed": 0.37,
+        "answer": "+0.29, +0.96, +0.97, +2.36",
+        "ground_truths": [
+          "English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively, Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively",
+          "For English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively., huge performance boosts on Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively"
+        ],
+        "budget_used": 2504,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 125,
+        "sample_id": "qasper_76f663a13234c9da9f1d78c72b52d73ab37da0977e0001d8",
+        "question": "What are method's improvements of F1 for NER task for English and Chinese datasets?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.6666666666666666,
+        "total_tokens": 2829,
+        "cost_efficiency": 0.23565453045834805,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.8923856019973755,
+        "elapsed": 0.3,
+        "answer": "Quora duplicate question detection and Bing People Also Ask",
+        "ground_truths": [
+          "Task 1: Quora Duplicate Question Pair Detection, Task 2: Ranking questions",
+          "Quora Duplicate Question Pair Detection, Ranking questions in Bing's People Also Ask"
+        ],
+        "budget_used": 2829,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 126,
+        "sample_id": "qasper_e57ea6390f796b88ab34da666c6576609db900eb9d0d9b24",
+        "question": "On which tasks do they test their conflict method?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 4563,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.552960991859436,
+        "elapsed": 0.53,
+        "answer": "MLE, RL, GAN",
+        "ground_truths": [
+          "Various tree structured neural networks including variants of Tree-LSTM, Tree-based CNN, RNTN, and non-tree models including variants of LSTMs, CNNs, residual, and self-attention based networks",
+          "Sentence classification baselines: RNTN (Socher et al. 2013), AdaMC-RNTN (Dong et al. 2014), TE-RNTN (Qian et al. 2015), TBCNN (Mou et al. 2015), Tree-LSTM (Tai, Socher, and Manning 2015), AdaHT-LSTM-CM (Liu, Qiu, and Huang 2017), DC-TreeLSTM (Liu, Qiu, and Huang 2017), TE-LSTM (Huang, Qian, and Zhu 2017), BiConTree (Teng and Zhang 2017), Gumbel Tree-LSTM (Choi, Yoo, and Lee 2018), TreeNet (Cheng et al. 2018), CNN (Kim 2014), AdaSent (Zhao, Lu, and Poupart 2015), LSTM-CNN (Zhou et al. 2016), byte-mLSTM (Radford, Jozefowicz, and Sutskever 2017), BCN + Char + CoVe (McCann et al. 2017), BCN + Char + ELMo (Peters et al. 2018). \nStanford Natural Language Inference baselines: Latent Syntax Tree-LSTM (Yogatama et al. 2017), Tree-based CNN (Mou et al. 2016), Gumbel Tree-LSTM (Choi, Yoo, and Lee 2018), NSE (Munkhdalai and Yu 2017), Reinforced Self- Attention Network (Shen et al. 2018), Residual stacked encoders: (Nie and Bansal 2017), BiLSTM with generalized pooling (Chen, Ling, and Zhu 2018)."
+        ],
+        "budget_used": 4563,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 127,
+        "sample_id": "qasper_debdd11c3c5802df0fbef5055ef8d57888c833e2a230e0b9",
+        "question": "Which baselines did they compare against?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7823,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5749771595001221,
+        "elapsed": 0.67,
+        "answer": "relation detection",
+        "ground_truths": [
+          "answer questions by obtaining information from KB tuples ",
+          "hierarchical matching between questions and relations with residual learning"
+        ],
+        "budget_used": 7823,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 128,
+        "sample_id": "qasper_f028740d1aa46f5337578cc37bb55f6c8ac0864856b26096",
+        "question": "What is te core component for KBQA?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2078,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4204455614089966,
+        "elapsed": 0.45,
+        "answer": "FD, CNT + CI + CD",
+        "ground_truths": [
+          "name-based Nearest-Neighbor model (NN), Encoder-Decoder baseline with ingredient attention (Enc-Dec)"
+        ],
+        "budget_used": 2078,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 129,
+        "sample_id": "qasper_78ec3790de7582388e6f9f2e428ddd2f6cccef851a8fcd57",
+        "question": "What are the baseline models?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7293,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.507398247718811,
+        "elapsed": 0.67,
+        "answer": "manual inspection, POS tagging, coreference graphs",
+        "ground_truths": [
+          "spot patterns by just looking at a collection of images, tag all descriptions with part-of-speech information, I applied Louvain clustering",
+          "Looking for adjectives marking the noun \"baby\" and also looking for most-common adjectives related to certain nouns using POS-tagging"
+        ],
+        "budget_used": 7293,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 130,
+        "sample_id": "qasper_c6464e3b2dbf1c8412496fdef56cafcccd0ccb9dd1937886",
+        "question": "Which methods are considered to find examples of biases and unwarranted inferences??"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.3333333333333333,
+        "total_tokens": 6490,
+        "cost_efficiency": 0.051361068310220845,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.7974217534065247,
+        "elapsed": 0.58,
+        "answer": "English, Chinese, Korean",
+        "ground_truths": [
+          "English, French, German ",
+          "French, English, Spanish, Italian, Portuguese, Hebrew, Arabic"
+        ],
+        "budget_used": 6490,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 131,
+        "sample_id": "qasper_aaaf5a6e22afc0f84ee63ab9e8dfe9484462ef105aa44ec6",
+        "question": "What language do they explore?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6392,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2283557951450348,
+        "elapsed": 0.67,
+        "answer": "67 different models",
+        "ground_truths": [
+          "Stacked LSTMs, Cell-aware Stacked LSTMs, Sentence Encoders, Top-layer Classifiers"
+        ],
+        "budget_used": 6392,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 132,
+        "sample_id": "qasper_1b96562949f4722fed7766bb0be032ca10cb98c89192068f",
+        "question": "Which models did they experiment with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3708,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5799617171287537,
+        "elapsed": 0.27,
+        "answer": "No",
+        "ground_truths": [
+          "Yes",
+          "Unanswerable"
+        ],
+        "budget_used": 3708,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 133,
+        "sample_id": "qasper_08034d93200eb0b2207fc07921f81e95f4a801c0961f3724",
+        "question": "Do they report results only on English data?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.25,
+        "total_tokens": 2931,
+        "cost_efficiency": 0.08529512111907199,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.4690692126750946,
+        "elapsed": 0.28,
+        "answer": "ILP-based, Sumy",
+        "ground_truths": [
+          "LSA, TextRank, LexRank and ILP-based summary.",
+          "LSA, TextRank, LexRank"
+        ],
+        "budget_used": 2931,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 134,
+        "sample_id": "qasper_36dd6c4714fb80bd70d4dc3805324eb2055fe272b85fa5c0",
+        "question": "What summarization algorithms did the authors experiment with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2490,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.39969921112060547,
+        "elapsed": 0.39,
+        "answer": "Du2017LearningTA, Zhou2017NeuralQG, Sun2018AnswerfocusedAP",
+        "ground_truths": [
+          "hLSTM",
+          "hLSTM"
+        ],
+        "budget_used": 2490,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 135,
+        "sample_id": "qasper_37555b3a43b9c65a02a522310fe737913a5863a33bf81c32",
+        "question": "What was the previous state of the art for this task?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 14501,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.22828596830368042,
+        "elapsed": 0.91,
+        "answer": "unknown",
+        "ground_truths": [
+          "Based on table results provided changing directed to undirected edges had least impact - max abs difference of 0.33 points on all three datasets."
+        ],
+        "budget_used": 14501,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 136,
+        "sample_id": "qasper_c6bf18dbbe6ad2c777f3b2db9f35a1b23c9e3ec2d138b186",
+        "question": "Which component is the least impactful?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 19546,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4208974838256836,
+        "elapsed": 1.34,
+        "answer": "concept-map-based MDS",
+        "ground_truths": [
+          "DTA18, DTA19",
+          "Diachronic Usage Relatedness (DURel) gold standard data set"
+        ],
+        "budget_used": 19546,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 137,
+        "sample_id": "qasper_d0c52dceef7d3b347e2f4543e601576d4d68324e7c543a6d",
+        "question": "What is the corpus used for the task?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.823529411764706,
+        "total_tokens": 2328,
+        "cost_efficiency": 0.3537497473216091,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.8758448362350464,
+        "elapsed": 0.33,
+        "answer": "Kannada, Hindi, Telugu, Malayalam, Bengali, English, and one more",
+        "ground_truths": [
+          "Hindi, English, Kannada, Telugu, Assamese, Bengali and Malayalam",
+          "Kannada, Hindi, Telugu, Malayalam, Bengali,  English and Assamese (in table, missing in text)"
+        ],
+        "budget_used": 2328,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 138,
+        "sample_id": "qasper_5acdda9ea1342cee04400bab5f4e3d23f394c14fa42f784d",
+        "question": "Which 7 Indian languages do they experiment with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10082,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2793900668621063,
+        "elapsed": 0.74,
+        "answer": "competitive performance",
+        "ground_truths": [
+          "Table TABREF6, Table TABREF8",
+          "when testing on English, the F1 score of the model training on Chinese (Zh) is 53.8,  F1 score is only 44.1 for the model training on Zh-En"
+        ],
+        "budget_used": 10082,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 139,
+        "sample_id": "qasper_7fc2e4d78ed71fd9cb767560f9f8f69124754bf212e2e3dc",
+        "question": "What is the model performance on target language reading comprehension?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3154,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.18289192020893097,
+        "elapsed": 0.27,
+        "answer": "5.3%",
+        "ground_truths": [
+          "Metric difference between Aloha and best baseline score:\nHits@1/20: +0.061 (0.3642 vs 0.3032)\nMRR: +0.0572(0.5114 vs 0.4542)\nF1: -0.0484 (0.3901 vs 0.4385)\nBLEU: +0.0474 (0.2867 vs 0.2393)"
+        ],
+        "budget_used": 3154,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 140,
+        "sample_id": "qasper_c3dc6e575eeee19145547b339ae1c7af914dfde59a652000",
+        "question": "How big is the difference in performance between proposed model and baselines?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 18785,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.13139554858207703,
+        "elapsed": 1.29,
+        "answer": "unknown",
+        "ground_truths": [
+          "ARAM has achieved improvement over all baseline methods using reverese perplexity and  slef-BLEU metric.  The maximum reverse perplexity improvement 936,16 is gained for EMNLP2017  WMT  dataset and  48,44 for COCO dataset.",
+          "Compared to the baselines, ARAML does not do better in terms of perplexity on COCO and EMNLP 2017 WMT datasets, but it does by up to 0.27 Self-BLEU points on COCO and 0.35 Self-BLEU on EMNLP 2017 WMT. In terms of Grammaticality and Relevance, it scores better than the baselines on up to 75.5% and 73% of the cases respectively."
+        ],
+        "budget_used": 18785,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 141,
+        "sample_id": "qasper_a8f155f6d0b86040e21fdb913b07c5fa675b82dbacc0674e",
+        "question": "How much improvement is gained from Adversarial Reward Augmented Maximum Likelihood (ARAML)?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.08695652173913045,
+        "total_tokens": 5217,
+        "cost_efficiency": 0.0166679167604237,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3922884464263916,
+        "elapsed": 0.62,
+        "answer": "human scores correlate with model trends",
+        "ground_truths": [
+          "The authors showed few tweets where neither and implicit hatred content exist but the model was able to discriminate"
+        ],
+        "budget_used": 5217,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 142,
+        "sample_id": "qasper_f7c52845824592155b90b879209bfaf82e6a8598c9cb9db0",
+        "question": "What evidence do the authors present that the model can capture some biases in data annotation and collection?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 17137,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.3686767518520355,
+        "elapsed": 1.22,
+        "answer": "unknown",
+        "ground_truths": [
+          "SVM, No-Answer Baseline (NA) , Word Count Baseline, Human Performance",
+          "No-Answer Baseline (NA), Word Count Baseline, Human Performance"
+        ],
+        "budget_used": 17137,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 143,
+        "sample_id": "qasper_e48405471fa8e3af3ddf67e7e9deb109523dfab05dc9d659",
+        "question": "Were other baselines tested to compare with the neural baseline?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 18757,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.27194052934646606,
+        "elapsed": 1.41,
+        "answer": "60 times larger",
+        "ground_truths": [
+          "Dataset contains 3606 total sentences and 79087 total entities.",
+          "ILPRL contains 548 sentences, OurNepali contains 3606 sentences"
+        ],
+        "budget_used": 18757,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 144,
+        "sample_id": "qasper_9c060535b14310dff1d863489d6ecd52f7ecffda0dcc9fcb",
+        "question": "What is the size of the dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.6666666666666666,
+        "total_tokens": 2146,
+        "cost_efficiency": 0.31065548306927615,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.6497032046318054,
+        "elapsed": 0.32,
+        "answer": "+0.58 for MRPC and +0.73 for QQP",
+        "ground_truths": [
+          "Using DSC loss improves the F1 score by +0.58 for MRPC and +0.73 for QQP",
+          "+0.58"
+        ],
+        "budget_used": 2146,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 145,
+        "sample_id": "qasper_c624b6d8a5c2cbf6ad3c24de6e42d7b1b6504fe608ee3733",
+        "question": "What are method improvements of F1 for paraphrase identification?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3749,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.34224429726600647,
+        "elapsed": 0.49,
+        "answer": "Natura 2000",
+        "ground_truths": [
+          "Answer with content missing: (Whole Method and Results sections) The primary dataset we use is the ERP data collected and computed by Frank et al. (2015), and we also use behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013) which were collected on the same set of 205 sentences.\nSelect:\n- ERP data collected and computed by Frank et al. (2015)\n- behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013)",
+          "the ERP data: BIBREF0"
+        ],
+        "budget_used": 3749,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 146,
+        "sample_id": "qasper_7fb2af0c4759875dc623bdfa5024e13f06a9288f1930470a",
+        "question": "What datasets are used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 3714,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.2663949429988861,
+        "elapsed": 0.27,
+        "answer": "sentences",
+        "ground_truths": [
+          "7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)",
+          "KARA ONE BIBREF17 , composed of multimodal data for stimulus-based, imagined and articulated speech state corresponding to 7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)"
+        ],
+        "budget_used": 3714,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 147,
+        "sample_id": "qasper_ec83bdfec205fe7374404faa05fe5420a2a7922e251c573d",
+        "question": "What data was presented to the subjects to elicit event-related responses?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2475,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.45375892519950867,
+        "elapsed": 0.27,
+        "answer": "Vanilla ST, Pre-training, Multi-task",
+        "ground_truths": [
+          "Pointer-Gen, Pointer-Gen+Pos, Pointer-Gen+Same-FT, Pointer-Gen+Pos-FT, Pointer-Gen+RL-ROUGE, Pointer-Gen+RL-SEN"
+        ],
+        "budget_used": 2475,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 148,
+        "sample_id": "qasper_57de270868df43af983000c70076588676aaf9bfb5fbfca5",
+        "question": "Which baselines are used for evaluation?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.09090909090909091,
+        "total_tokens": 1783,
+        "cost_efficiency": 0.05098659052669148,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.6718076467514038,
+        "elapsed": 0.24,
+        "answer": "SVM, LSTM, feed-forward",
+        "ground_truths": [
+          "Na\u00efve Bayes (NB), Logistic Regression (LR), Support Vector Machine (SVM), Random Forests (RF), Gradient Boosted Trees (GBT),  Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN)",
+          "Na\u00efve Bayes (NB), Logistic Regression (LR), Support Vector Machine (SVM), Random Forests (RF), Gradient Boosted Trees (GBT), CNN, RNN"
+        ],
+        "budget_used": 1783,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 149,
+        "sample_id": "qasper_bd9de91e4f20f4d0e8cbd1d442c97022e5410cc9a814aa0e",
+        "question": "What learning models are used on the dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.25,
+        "total_tokens": 2652,
+        "cost_efficiency": 0.0942684766214178,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5658441185951233,
+        "elapsed": 0.27,
+        "answer": "bi-directional and uni-directional",
+        "ground_truths": [
+          "uni-directional model to augment the decoder",
+          "bi-directional language model to augment the sequence to sequence encoder ,  uni-directional model to augment the decoder"
+        ],
+        "budget_used": 2652,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 150,
+        "sample_id": "qasper_0d39f8e4a71796ad340444ae3e5fe23b51beb9f47247d8a1",
+        "question": "What language model architectures are used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.1904761904761905,
+        "total_tokens": 1792,
+        "cost_efficiency": 0.10629251700680273,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5988065600395203,
+        "elapsed": 0.24,
+        "answer": "proportional to (1-p)",
+        "ground_truths": [
+          "One can think $(1-p_{i1})$ as a weight associated with each example, which changes as training proceeds. The intuition of changing $p_{i1}$ to $(1-p_{i1}) p_{i1}$ is to push down the weight of easy examples. For easy examples whose probability are approaching 0 or 1, $(1-p_{i1}) p_{i1}$ makes the model attach significantly less focus to them. Figure FIGREF23 gives gives an explanation from the perspective in derivative: the derivative of $\\frac{(1-p)p}{1+(1-p)p}$ with respect to $p$ approaches 0 immediately after $p$ approaches 0, which means the model attends less to examples once they are correctly classified.",
+          "associates each training example with a weight in proportion to $(1-p)$, and this weight dynamically changes as training proceeds"
+        ],
+        "budget_used": 1792,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 151,
+        "sample_id": "qasper_677dad703988e8f26b322211803fad38ffe9e58d1725f51a",
+        "question": "How are weights dynamically adjusted?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.15384615384615383,
+        "total_tokens": 8113,
+        "cost_efficiency": 0.018962918013823965,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.2513839602470398,
+        "elapsed": 0.82,
+        "answer": "3rd and 4th",
+        "ground_truths": [
+          "Reward of 11.8 for the A2C-chained model, 41.8 for the KG-A2C-chained model, 40 for A2C-Explore and 44 for KG-A2C-Explore.",
+          "KG-A2C-chained and KG-A2C-Explore both pass the bottleneck of a score of 40"
+        ],
+        "budget_used": 8113,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 152,
+        "sample_id": "qasper_3c1ef39c9ae5336afa8c7d3501bd8d24dc655c17ebf6c75f",
+        "question": "What are the results from these proposed strategies?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 14629,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4386981129646301,
+        "elapsed": 0.9,
+        "answer": "neural network",
+        "ground_truths": [
+          "Bayesian model of garg2012unsupervised as our base monolingual model"
+        ],
+        "budget_used": 14629,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 153,
+        "sample_id": "qasper_aad6558e94d7056e2b8acd03fbdac6448c16b0bf28d1f033",
+        "question": "What does an individual model consist of?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 19857,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.5090439915657043,
+        "elapsed": 1.48,
+        "answer": "undefined sound or pronunciations",
+        "ground_truths": [
+          "Unanswerable",
+          "Original transcription was labeled with additional labels in [] brackets with nonstandard pronunciation."
+        ],
+        "budget_used": 19857,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 154,
+        "sample_id": "qasper_4b9e15e7e39589f3a953e9e6637e00c28269be034f93c00b",
+        "question": "How is non-standard pronunciation identified?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.19999999999999998,
+        "total_tokens": 2588,
+        "cost_efficiency": 0.07727975270479133,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.7588777542114258,
+        "elapsed": 0.25,
+        "answer": "semi-character RNN",
+        "ground_truths": [
+          "A semi-character based RNN (ScRNN) treats the first and last characters individually, and is agnostic to the ordering of the internal characters",
+          "processes a sentence of words with misspelled characters, predicting the correct words at each step"
+        ],
+        "budget_used": 2588,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 155,
+        "sample_id": "qasper_715229da03cdd7077f0ea02c5b4f67489abe24d42e4ece22",
+        "question": "What is a semicharacter architecture?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.2,
+        "total_tokens": 1215,
+        "cost_efficiency": 0.1646090534979424,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5865756869316101,
+        "elapsed": 0.24,
+        "answer": "English, Spanish, Kiswahili, Welsh",
+        "ground_truths": [
+          "Bulgarian, Croatian, Czech, Danish, English, French, German, Indonesian, Italian, Norwegian, Persian, Polish, Portuguese, Slovenian, Spanish and Swedish",
+          "Bulgarian, Croatian, Czech, Danish, English, French, German, Indonesian, Italian, Norwegian, Persian, Polish, Portuguese, Slovenian, Spanish , Swedish"
+        ],
+        "budget_used": 1215,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 156,
+        "sample_id": "qasper_b96a5e2e8d4b32aff5401e97c66942bf33f6c3c62a43609d",
+        "question": "which languages are explored?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.3333333333333333,
+        "total_tokens": 3803,
+        "cost_efficiency": 0.08765010079761591,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.6047887206077576,
+        "elapsed": 0.31,
+        "answer": "outperforms all baselines",
+        "ground_truths": [
+          "NCEL consistently outperforms various baselines with a favorable generalization ability"
+        ],
+        "budget_used": 3803,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 157,
+        "sample_id": "qasper_914ecea04fa73d3a61afe04a4dabd1dc5b80a0aa66784a9b",
+        "question": "How effective is their NCEL approach overall?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10634,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5111536383628845,
+        "elapsed": 0.8,
+        "answer": "unknown",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 10634,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 158,
+        "sample_id": "qasper_757c3e92861be1ad45a06d157bb10fe162bd2163bc3baa6c",
+        "question": "Is the data de-identified?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1817,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2893519997596741,
+        "elapsed": 0.44,
+        "answer": "FD and CNT + CI + CD",
+        "ground_truths": [
+          "error detection system by Rei2016",
+          "error detection system by Rei2016"
+        ],
+        "budget_used": 1817,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 159,
+        "sample_id": "qasper_1fc62062641bf85a160d7465aefb91870235e6c815b392cf",
+        "question": "What was the baseline used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1912,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3945801258087158,
+        "elapsed": 0.21,
+        "answer": "PubMed Central",
+        "ground_truths": [
+          "clinical notes from the CE task in 2010 i2b2/VA",
+          "clinical notes from the CE task in 2010 i2b2/VA "
+        ],
+        "budget_used": 1912,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 160,
+        "sample_id": "qasper_e7860b94e9aedb1f9b1e5a8839cb1424486c3f2dd69ee124",
+        "question": "where did they obtain the annotated clinical notes from?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7240,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.20277296006679535,
+        "elapsed": 0.64,
+        "answer": "unknown",
+        "ground_truths": [
+          "ecause this process is similar to the cloze task in BERT's pre-train process, therefore by using the ability of the contextual language model the decoder can generate more fluent and natural sequences."
+        ],
+        "budget_used": 7240,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 161,
+        "sample_id": "qasper_ea4db579b5224fe0fa413ee436a5f4f56777dfa3e25d99d7",
+        "question": "Why masking words in the decoder is helpful?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10393,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.44104787707328796,
+        "elapsed": 1.22,
+        "answer": "CSAT",
+        "ground_truths": [
+          "Unanswerable",
+          " Paraphrase Database (PPDB) ,  book corpus",
+          "Unanswerable"
+        ],
+        "budget_used": 10393,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 162,
+        "sample_id": "qasper_f3b5a2a6642523c5347d7612ee64a3378c6592ea58a0857e",
+        "question": "Which dataset do they use?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7888,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.27731966972351074,
+        "elapsed": 0.63,
+        "answer": "standard and lexical features",
+        "ground_truths": [
+          "Unanswerable"
+        ],
+        "budget_used": 7888,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 163,
+        "sample_id": "qasper_10f50fd914b227d12f503b3ef4ac5fe772e70f44557c17b5",
+        "question": "What features are used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6864,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.32121536135673523,
+        "elapsed": 0.59,
+        "answer": "three annotators majority vote",
+        "ground_truths": [
+          "no evidence of depression, depressed mood, disturbed sleep, fatigue or loss of energy",
+          "The annotations are based on evidence of depression and further annotated by the depressive symptom if there is evidence of depression"
+        ],
+        "budget_used": 6864,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 164,
+        "sample_id": "qasper_a49d38fea6e6ffd631d227f17753ce20624d17bd8a04ee03",
+        "question": "How is the dataset annotated?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 7140,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.20871421694755554,
+        "elapsed": 0.66,
+        "answer": "unknown",
+        "ground_truths": [
+          "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+          "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800"
+        ],
+        "budget_used": 7140,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 165,
+        "sample_id": "qasper_591249c5522d87dcf4eeb6e1fc35bbf56a2290d23c83544d",
+        "question": "Which eight NER tasks did they evaluate on?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.20000000000000004,
+        "total_tokens": 14348,
+        "cost_efficiency": 0.013939224979091164,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5718829035758972,
+        "elapsed": 1.05,
+        "answer": "back-translation using Spanish or Finnish",
+        "ground_truths": [
+          "using the machine translation platform Apertium ",
+          "machine translation platform Apertium BIBREF5"
+        ],
+        "budget_used": 14348,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 166,
+        "sample_id": "qasper_c09598fc924dab440fb92fcd82dff116759ed11f5947b3c0",
+        "question": "How was the training data translated?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.1111111111111111,
+        "total_tokens": 2697,
+        "cost_efficiency": 0.04119803897334486,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.30272433161735535,
+        "elapsed": 0.46,
+        "answer": "Theano and Blocks",
+        "ground_truths": [
+          "AllWords model by counting the frequencies of all the remaining words and training a multinomial Naive Bayes classifier"
+        ],
+        "budget_used": 2697,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 167,
+        "sample_id": "qasper_679cbfcf05ceb304bfbc0f4ea24597aeff90611a76a374a2",
+        "question": "What model did they use for their system?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.06896551724137931,
+        "total_tokens": 8958,
+        "cost_efficiency": 0.007698762808816623,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.42402684688568115,
+        "elapsed": 0.91,
+        "answer": "No-Answer Baseline",
+        "ground_truths": [
+          "The baseline system for the SLC task is a very simple logistic regression classifier with default parameters. The baseline for the FLC task generates spans and selects one of the 18 techniques randomly.",
+          "SLC task is a very simple logistic regression classifier, FLC task generates spans and selects one of the 18 techniques randomly"
+        ],
+        "budget_used": 8958,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 168,
+        "sample_id": "qasper_03e03cd498cae30eb47667209de54bfe6545647ddfe4457d",
+        "question": "What was the baseline for this task?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 14115,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.2345586121082306,
+        "elapsed": 1.16,
+        "answer": "sane baselines",
+        "ground_truths": [
+          "They compare with the following models: by Pedersen (2017), by Pramanick and Das (2017), by Mikhalkova and Karyakin (2017),  by Vadehra (2017), Indurthi and Oota (2017), by Vechtomova (2017), by (Cai et al., 2018), and CRF."
+        ],
+        "budget_used": 14115,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 169,
+        "sample_id": "qasper_2561836b391d69be52ba4d97583238407f2fa80afef9a15b",
+        "question": "What baselines do they compare with?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.22222222222222218,
+        "total_tokens": 25757,
+        "cost_efficiency": 0.008627643833607259,
+        "recursion_depth": 4,
+        "semantic_similarity": 0.6020183563232422,
+        "elapsed": 1.77,
+        "answer": "assigned a political bias label",
+        "ground_truths": [
+          "By assigning a political bias label to each news article and training only on left-biased or right-biased outlets of both disinformation and mainstream domains",
+          "we also account for political biases inherent to different news sources, referring to the procedure proposed in BIBREF2 to label different outlets. Overall we show that we are able to classify credible vs non-credible diffusion networks (and consequently news articles) with high accuracy (AUROC up to 94%), even when accounting for the political bias of sources (and training only on left-biased or right-biased articles). We observe that the layer of mentions alone conveys useful information for the classification, denoting a different usage of this functionality when sharing news belonging to the two news domains. We also show that most discriminative features, which are relative to the breadth and depth of largest cascades in different layers, are the same across the two countries."
+        ],
+        "budget_used": 25757,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 170,
+        "sample_id": "qasper_acb71edfecd0645219cfd258956141fe666557f8debad399",
+        "question": "How is the political bias of different sources included in the model?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.1111111111111111,
+        "total_tokens": 1803,
+        "cost_efficiency": 0.06162568558575214,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3672887980937958,
+        "elapsed": 0.21,
+        "answer": "internet",
+        "ground_truths": [
+          "ancient Chinese history records in several dynasties (about 1000BC-200BC) and articles written by celebrities of that era",
+          "Ancient Chinese history records in several dynasties and articles written by celebrities during 1000BC-200BC collected from the internet "
+        ],
+        "budget_used": 1803,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 171,
+        "sample_id": "qasper_72bf7a9599ea8ea1cf309f0dfe07f16f2e05d59ff82f4a37",
+        "question": "Where does the ancient Chinese dataset come from?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1879,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.6700180768966675,
+        "elapsed": 0.21,
+        "answer": "Spanish",
+        "ground_truths": [
+          "English",
+          "English ",
+          "English"
+        ],
+        "budget_used": 1879,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 172,
+        "sample_id": "qasper_85a7083bae278e83df0fea37003937a9294638f488a18a83",
+        "question": "In what language are the tweets?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1873,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.2331744134426117,
+        "elapsed": 0.26,
+        "answer": "OntoNotes4.0, MSRA",
+        "ground_truths": [
+          "Answer with content missing: (Data section) Chinese with version 5.1 of the Chinese Penn Treebank (CTB)"
+        ],
+        "budget_used": 1873,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 173,
+        "sample_id": "qasper_6ab7a0f094ebc681c85b0bdbf251970c5fc6bc638da5e3b5",
+        "question": "which chinese datasets were used?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 10242,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4413183927536011,
+        "elapsed": 0.95,
+        "answer": "unknown",
+        "ground_truths": [
+          "eight layers"
+        ],
+        "budget_used": 10242,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 174,
+        "sample_id": "qasper_c8ddf1d2e1192893ee5bf9e0ffdeb6762a7a2f719d299c28",
+        "question": "How many layers does the UTCNN model have?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1901,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.46340876817703247,
+        "elapsed": 0.23,
+        "answer": "Wikipedia and arXiv",
+        "ground_truths": [
+          " the same datasets as BIBREF7",
+          "same datasets as BIBREF7"
+        ],
+        "budget_used": 1901,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 175,
+        "sample_id": "qasper_3f3d64d45cd4761fa7a9da94fbc4c41b27f3a7b856117638",
+        "question": "what dataset is used in this paper?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.8,
+        "total_tokens": 9409,
+        "cost_efficiency": 0.08502497608672548,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.9495717883110046,
+        "elapsed": 0.73,
+        "answer": "MEDDOCAN and NUBes",
+        "ground_truths": [
+          "MEDDOCAN, NUBes-PHI",
+          "MEDDOCAN, NUBes "
+        ],
+        "budget_used": 9409,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 176,
+        "sample_id": "qasper_806667777a33e5aede1bd3a62cbb5562f99b2223f68b98fe",
+        "question": "What are the clinical datasets used in the paper?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 23672,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.37286487221717834,
+        "elapsed": 1.49,
+        "answer": "prefixes and suffixes",
+        "ground_truths": [
+          "Unanswerable"
+        ],
+        "budget_used": 23672,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 177,
+        "sample_id": "qasper_ed98266f89745750cb92ebc16c941888f1b0291d405d14e2",
+        "question": "What traditional linguistics features did they use?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 27306,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.5823382139205933,
+        "elapsed": 1.77,
+        "answer": "Hits@n/N, Mean Rank, MRR, F1-score, BLEU",
+        "ground_truths": [
+          "Coverage, Avg. MCC and avg. +ve F1 score",
+          "strategy formulation ability, we introduce a measure called Coverage( INLINEFORM0 ), To evaluate the predictive performance, we use Avg. MCC and avg. +ve F1 score"
+        ],
+        "budget_used": 27306,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 178,
+        "sample_id": "qasper_ede810c7fa069014dc1b6fe66c54079ce1fe81903c684600",
+        "question": "What metrics are used to establish that this makes chatbots more knowledgeable and better at learning and conversation? "
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 8861,
+        "cost_efficiency": 0.11285407967498025,
+        "recursion_depth": 2,
+        "semantic_similarity": 1.0,
+        "elapsed": 0.63,
+        "answer": "Yes",
+        "ground_truths": [
+          "Yes",
+          "No"
+        ],
+        "budget_used": 8861,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 179,
+        "sample_id": "qasper_be6e56c9310a931e883d529da75b125058563bcf4d8d16d0",
+        "question": "Do they employ their indexing-based method to create a sample of a QA Wikipedia dataset?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.8,
+        "total_tokens": 1739,
+        "cost_efficiency": 0.4600345025876941,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9751660823822021,
+        "elapsed": 0.26,
+        "answer": "Galatasaray and Fenerbah\u00e7e",
+        "ground_truths": [
+          "Galatasaray, Fenerbah\u00e7e",
+          "Galatasaray , Fenerbah\u00e7e "
+        ],
+        "budget_used": 1739,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 180,
+        "sample_id": "qasper_9694f6b846301d401e87c4d0456a400913361db16c05503c",
+        "question": "Which sports clubs are the targets?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1757,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.33211156725883484,
+        "elapsed": 0.24,
+        "answer": "Normal reading and task-specific reading",
+        "ground_truths": [
+          "Irony Classifier, Sentiment Classifier for Irony, Sentiment Classifier for Non-irony, transformation from ironic sentences to non-ironic sentences"
+        ],
+        "budget_used": 1757,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 181,
+        "sample_id": "qasper_78224546bfb859e5412a0d5ef1b030ea0b3844c9987c79ff",
+        "question": "What experiments are conducted?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.16,
+        "total_tokens": 2576,
+        "cost_efficiency": 0.062111801242236024,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5247268676757812,
+        "elapsed": 0.24,
+        "answer": "Gaussian weight matrix",
+        "ground_truths": [
+          "pays attentions to adjacent characters and casts a localness relationship between the characters as a fixed Gaussian weight assuming the weight relies on the distance between characters",
+          "Gaussian-masked directional attention can be described as a function to map queries and key-value pairs to the representation of input, Gaussian-masked directional attention expects to pay attention to the adjacent characters of each positions and cast the localness relationship between characters as a fix Gaussian weight for attention, Gaussian weight only relys on the distance between characters"
+        ],
+        "budget_used": 2576,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 182,
+        "sample_id": "qasper_34e4bb298d4e2c19c2fce8670a00196cddd9f361eeb09a9a",
+        "question": "How does Gaussian-masked directional multi-head attention works?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.28571428571428575,
+        "total_tokens": 2862,
+        "cost_efficiency": 0.09983028850953381,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.49823275208473206,
+        "elapsed": 0.27,
+        "answer": "Twitter, Facebook, forums",
+        "ground_truths": [
+          "Facebook status update messages",
+          "Facebook status update messages"
+        ],
+        "budget_used": 2862,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 183,
+        "sample_id": "qasper_b80ef6cf65d0728f2a3a6c812d50121f97dc555c71d8871d",
+        "question": "What types of social media did they consider?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.28571428571428575,
+        "total_tokens": 5799,
+        "cost_efficiency": 0.04926957849875595,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.5724145174026489,
+        "elapsed": 0.57,
+        "answer": "100 baseline features",
+        "ground_truths": [
+          " The features extracted from CNN."
+        ],
+        "budget_used": 5799,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 184,
+        "sample_id": "qasper_c6aff9577f2b48117cc4b4d11e8acfc1ffb55ec48717b69b",
+        "question": "What are the network's baseline features?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.2222222222222222,
+        "total_tokens": 6745,
+        "cost_efficiency": 0.032946215303517004,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.4488585293292999,
+        "elapsed": 0.64,
+        "answer": "probability of dropout",
+        "ground_truths": [
+          "number of clusters, seed value in clustering, selection of word vectors, window size and dimension of embedding",
+          "different number of clusters, different embeddings"
+        ],
+        "budget_used": 6745,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 185,
+        "sample_id": "qasper_9c415874c0c9fba5d1111bf3d9cb379fcbeff17fcccb560a",
+        "question": "Which hyperparameters were varied in the experiments on the four tasks?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 9383,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.2832051217556,
+        "elapsed": 1.01,
+        "answer": "score 4",
+        "ground_truths": [
+          "column Ens Test in Table TABREF19"
+        ],
+        "budget_used": 9383,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 186,
+        "sample_id": "qasper_021d8b537118d33026257c7aa79d0405d126e2d35962d221",
+        "question": "What were the scores of their system?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 13607,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.2205500453710556,
+        "elapsed": 0.99,
+        "answer": "694,110 tokens",
+        "ground_truths": [
+          "8,275 sentences and 167,739 words in total",
+          "The corpus comprises 8,275 sentences and 167,739 words in total."
+        ],
+        "budget_used": 13607,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 187,
+        "sample_id": "qasper_3b3fcd0ee773501a21c5eb6159746fa29bdc3498329525e5",
+        "question": "How large is the corpus?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 9965,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.6730062961578369,
+        "elapsed": 0.76,
+        "answer": "unknown",
+        "ground_truths": [
+          "Unanswerable",
+          "Unanswerable"
+        ],
+        "budget_used": 9965,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 188,
+        "sample_id": "qasper_ca91b274c44baec976e7acbd926d7d823fd5a81e34dfcce1",
+        "question": "Is it possible to convert a cloze-style questions to a naturally-looking questions?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.14285714285714288,
+        "total_tokens": 2401,
+        "cost_efficiency": 0.05949901826619861,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5993927717208862,
+        "elapsed": 0.25,
+        "answer": "NER, sentiment analysis",
+        "ground_truths": [
+          "text classification for themes including sentiment, web-page, science, medical and healthcare"
+        ],
+        "budget_used": 2401,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 189,
+        "sample_id": "qasper_eb64a6b64d9837a23cd1824be1986861b0b23d98ff1c52b1",
+        "question": "What NLP tasks do they consider?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1099,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.3717751204967499,
+        "elapsed": 0.2,
+        "answer": "GE-FL",
+        "ground_truths": [
+          "bag-of-words model, CNN"
+        ],
+        "budget_used": 1099,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 190,
+        "sample_id": "qasper_b5481f9dfee2d9dd2154b3396a702c72f00b86508b001651",
+        "question": "What previous methods is their model compared to?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.28571428571428575,
+        "total_tokens": 8678,
+        "cost_efficiency": 0.032923978533566,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.7406178712844849,
+        "elapsed": 0.76,
+        "answer": "much larger",
+        "ground_truths": [
+          "By 14 times.",
+          "up to 1.95 times larger"
+        ],
+        "budget_used": 8678,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 191,
+        "sample_id": "qasper_0012658ce252037bf12bb47de21ea785b1ee2731e5bd809f",
+        "question": "How larger are the training sets of these versions of ELMo compared to the previous ones?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 6544,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 2,
+        "semantic_similarity": 0.3456711769104004,
+        "elapsed": 0.61,
+        "answer": "662,530",
+        "ground_truths": [
+          "3606",
+          "6946"
+        ],
+        "budget_used": 6544,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 192,
+        "sample_id": "qasper_547c0b203cd3f5e26ebf4709ca03599db12e8d1bb08bc1ba",
+        "question": "How many sentences does the dataset contain?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 15471,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4087342619895935,
+        "elapsed": 1.23,
+        "answer": "Bi-encoder, Cross-encoder, Poly-encoder",
+        "ground_truths": [
+          "MLP",
+          "Eusboost, MWMOTE"
+        ],
+        "budget_used": 15471,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 193,
+        "sample_id": "qasper_d999910bed46747299b4c315cc345dc978d979252f65d39e",
+        "question": "Which models/frameworks do they compare to?"
+      },
+      {
+        "exact_match": 1,
+        "f1": 1.0,
+        "total_tokens": 2810,
+        "cost_efficiency": 0.35587188612099646,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.9807444214820862,
+        "elapsed": 0.24,
+        "answer": "yes",
+        "ground_truths": [
+          "Yes",
+          "Yes"
+        ],
+        "budget_used": 2810,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 194,
+        "sample_id": "qasper_b3d9af44008c13b316e929ad00b8eeea477fdbf5aa50eab7",
+        "question": "Does their NER model learn NER from both text and images?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 2352,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.5799617171287537,
+        "elapsed": 0.23,
+        "answer": "No",
+        "ground_truths": [
+          "Yes",
+          "Unanswerable"
+        ],
+        "budget_used": 2352,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 195,
+        "sample_id": "qasper_2f457d7ab54cb1afc5be7e5171425354617f49b8f75d90fa",
+        "question": "Do they evaluate only on English datasets?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 1961,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 1,
+        "semantic_similarity": 0.48979583382606506,
+        "elapsed": 0.25,
+        "answer": "0.333",
+        "ground_truths": [
+          "0.5115",
+          "0.6103"
+        ],
+        "budget_used": 1961,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 196,
+        "sample_id": "qasper_160075b535e7b0c17c873ce4ffc5bfc9735ba43fcff32757",
+        "question": "What was their highest MRR score?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 24390,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 5,
+        "semantic_similarity": 0.2843910753726959,
+        "elapsed": 2.08,
+        "answer": "six contemporary MRC datasets",
+        "ground_truths": [
+          " Wall Street Journal (WSJ) portion of the Penn Treebank",
+          "Unanswerable"
+        ],
+        "budget_used": 24390,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 197,
+        "sample_id": "qasper_dd771b6e98a15ceb55e41e4c6e948e1ab1248d51111fb5c1",
+        "question": "What datasets do they evaluate on?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.7499999999999999,
+        "total_tokens": 18962,
+        "cost_efficiency": 0.03955278979010652,
+        "recursion_depth": 5,
+        "semantic_similarity": 0.8057472109794617,
+        "elapsed": 1.65,
+        "answer": "survey among engineers",
+        "ground_truths": [
+          "By conducting a survey among engineers",
+          "Unanswerable"
+        ],
+        "budget_used": 18962,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 198,
+        "sample_id": "qasper_f0f715a6867aa0e4b6ef1eab6827162fba00296faa55114e",
+        "question": "How do the authors evidence the claim that many engineers find it a big overhead to choose from multiple frameworks, models and optimization techniques?"
+      },
+      {
+        "exact_match": 0,
+        "f1": 0.0,
+        "total_tokens": 8930,
+        "cost_efficiency": 0.0,
+        "recursion_depth": 3,
+        "semantic_similarity": 0.4054659605026245,
+        "elapsed": 0.94,
+        "answer": "unknown",
+        "ground_truths": [
+          "SimpleQuestions, WebQSP",
+          "WebQSP, SimpleQuestions"
+        ],
+        "budget_used": 8930,
+        "budget_limit": 16000,
+        "system": "budget_aware_rlm_e0.001",
+        "sample_idx": 199,
+        "sample_id": "qasper_9de7829de79f59d8deeb2d8ecc1652d081394c258cbce691",
+        "question": "On which benchmarks they achieve the state of the art?"
+      }
+    ]
+  }
+}

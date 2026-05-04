@@ -1,14 +1,26 @@
 from src.models.llm import generate
 from src.retrieval.vectordb import similarity_search
+from src.rag.pipeline import RAG_SYSTEM_PROMPT
 from configs.config import TOP_K, MAX_RECURSION_DEPTH
 
 RLM_SYSTEM_PROMPT = (
     "You are a research assistant. Given some context and a question, do one of two things:\n"
     "1. If you have enough information to answer, provide the final answer.\n"
     "2. If you need more information, generate a follow-up search query to find it.\n\n"
-    "Respond in this format:\n"
+    "Respond in this exact format (two lines):\n"
     "STATUS: ANSWER or SEARCH\n"
-    "CONTENT: <your answer or search query>"
+    "CONTENT: <answer or search query>\n\n"
+    "When STATUS is ANSWER, CONTENT must follow these rules:\n"
+    "- 1-5 words. The shortest correct form (name, entity, number, or short phrase).\n"
+    "- No full sentences. No explanation. No preamble like \"the answer is\".\n"
+    "- No leading articles (\"a\", \"an\", \"the\") unless part of a proper title.\n"
+    "- If the answer cannot be determined from the context, CONTENT is exactly: unknown\n\n"
+    "Examples of an ANSWER response:\n"
+    "STATUS: ANSWER\n"
+    "CONTENT: Macduff\n\n"
+    "STATUS: ANSWER\n"
+    "CONTENT: three\n\n"
+    "When STATUS is SEARCH, CONTENT is a focused search query (a phrase, not a sentence)."
 )
 
 
@@ -73,11 +85,10 @@ def fixed_depth_rlm(query, max_depth=MAX_RECURSION_DEPTH, top_k=TOP_K, max_token
             break
         current_query = content
 
-    # if we ran out of depth without answering, force a final answer
     if status != "ANSWER":
         context_str = "\n\n---\n\n".join(c["content"] for c in all_context)
-        prompt = f"Context:\n{context_str}\n\nQuestion: {query}\nBased on all the context above, provide your best answer:"
-        content, usage = generate(prompt, max_tokens=max_tokens)
+        prompt = f"Context:\n{context_str}\n\nQuestion: {query}\nAnswer:"
+        content, usage = generate(prompt, system_prompt=RAG_SYSTEM_PROMPT, max_tokens=max_tokens)
         for k in total_usage:
             total_usage[k] += usage[k]
 

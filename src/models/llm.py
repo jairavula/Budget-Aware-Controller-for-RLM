@@ -3,7 +3,6 @@ from configs.config import LLM_BASE_URL, LLM_API_KEY, LLM_MODEL
 
 client = OpenAI(base_url=LLM_BASE_URL, api_key=LLM_API_KEY)
 
-# ~4 chars per token; reserve max_tokens + 200 for system/overhead
 _CHARS_PER_TOKEN = 4
 _CONTEXT_RESERVE_TOKENS = 8192
 
@@ -14,6 +13,9 @@ def _truncate(prompt, max_tokens, system_prompt):
     if len(prompt) > limit:
         prompt = prompt[-limit:]
     return prompt
+
+
+_EXTRA_BODY = {"chat_template_kwargs": {"enable_thinking": False}}
 
 
 def generate(prompt, system_prompt=None, max_tokens=1024, temperature=0.3):
@@ -28,6 +30,7 @@ def generate(prompt, system_prompt=None, max_tokens=1024, temperature=0.3):
             messages=messages,
             max_tokens=max_tokens,
             temperature=temperature,
+            extra_body=_EXTRA_BODY,
         )
     except BadRequestError:
         prompt = _truncate(prompt, max_tokens, system_prompt)
@@ -37,6 +40,7 @@ def generate(prompt, system_prompt=None, max_tokens=1024, temperature=0.3):
             messages=messages,
             max_tokens=max_tokens,
             temperature=temperature,
+            extra_body=_EXTRA_BODY,
         )
 
     usage = {

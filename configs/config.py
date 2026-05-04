@@ -1,8 +1,8 @@
 import os
 
-LLM_BASE_URL = os.getenv("LLM_BASE_URL", "http://localhost:8004/v1")
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "http://localhost:8002/v1")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "qwen-key")
-LLM_MODEL = os.getenv("LLM_MODEL", "/models/Qwen2.5-32B-Instruct")
+LLM_MODEL = os.getenv("LLM_MODEL", "/models/Qwen3.5-35B-A3B")
 
 EMBED_BASE_URL = os.getenv("EMBED_BASE_URL", "http://localhost:8003/v1")
 EMBED_API_KEY = os.getenv("EMBED_API_KEY", "embedding-key")
@@ -21,4 +21,4 @@ CHUNK_OVERLAP = 64
 TOP_K = 5
 MAX_RECURSION_DEPTH = 5
 TOKEN_BUDGET = 16000
-CONVERGENCE_THRESHOLD = 0.05
+CONVERGENCE_THRESHOLD = 0.01

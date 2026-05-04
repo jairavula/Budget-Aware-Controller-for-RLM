@@ -12,6 +12,15 @@ def get_connection(need_vector=True):
     return conn
 
 
+def clear_db():
+    conn = get_connection(need_vector=False)
+    cur = conn.cursor()
+    cur.execute("DROP TABLE IF EXISTS chunks CASCADE;")
+    conn.commit()
+    cur.close()
+    conn.close()
+
+
 def init_db():
     conn = get_connection(need_vector=False)
     cur = conn.cursor()

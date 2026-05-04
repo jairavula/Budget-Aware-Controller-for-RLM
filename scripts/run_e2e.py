@@ -27,8 +27,8 @@ def run():
     systems = {
         "Vanilla LLM": vanilla_llm,
         "RAG": rag,
-        "Fixed-Depth RLM": lambda q: fixed_depth_rlm(q, max_depth=3),
-        "Budget-Aware RLM": lambda q: budget_aware_rlm(q, token_budget=8000, max_depth=3),
+        "Fixed-Depth RLM": lambda q: fixed_depth_rlm(q, max_depth=5),
+        "Budget-Aware RLM": lambda q: budget_aware_rlm(q, token_budget=16000, max_depth=5),
     }
 
     results = {}

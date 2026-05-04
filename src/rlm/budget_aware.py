@@ -3,6 +3,7 @@ from src.models.llm import generate
 from src.models.embeddings import embed_single
 from src.retrieval.vectordb import similarity_search
 from src.rlm.fixed_depth import parse_response, dedup_chunks, RLM_SYSTEM_PROMPT
+from src.rag.pipeline import RAG_SYSTEM_PROMPT
 from configs.config import TOP_K, TOKEN_BUDGET, CONVERGENCE_THRESHOLD, MAX_RECURSION_DEPTH
 
 
@@ -31,11 +32,10 @@ def budget_aware_rlm(query, token_budget=TOKEN_BUDGET, epsilon=CONVERGENCE_THRES
         cumulative_tokens += usage["total_tokens"]
         status, content = parse_response(answer)
 
-        # semantic convergence check
         cur_emb = embed_single(content)
         delta_t = None
         if prev_emb is not None:
-            delta_t = 1.0 - cosine_sim(cur_emb, prev_emb)
+            delta_t = float(1.0 - cosine_sim(cur_emb, prev_emb))
         prev_emb = cur_emb
 
         budget_exceeded = cumulative_tokens >= token_budget
@@ -54,8 +54,8 @@ def budget_aware_rlm(query, token_budget=TOKEN_BUDGET, epsilon=CONVERGENCE_THRES
 
     if status != "ANSWER":
         context_str = "\n\n---\n\n".join(c["content"] for c in all_context)
-        prompt = f"Context:\n{context_str}\n\nQuestion: {query}\nBased on all the context above, provide your best answer:"
-        content, usage = generate(prompt, max_tokens=max_tokens)
+        prompt = f"Context:\n{context_str}\n\nQuestion: {query}\nAnswer:"
+        content, usage = generate(prompt, system_prompt=RAG_SYSTEM_PROMPT, max_tokens=max_tokens)
         cumulative_tokens += usage["total_tokens"]
 
     total_usage = {

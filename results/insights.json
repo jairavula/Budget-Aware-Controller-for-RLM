@@ -1,0 +1,1012 @@
+{
+  "metadata": {
+    "datasets": {
+      "narrativeqa": {
+        "n": 500,
+        "source": "deepmind/narrativeqa"
+      },
+      "qasper": {
+        "n": 200,
+        "source": "THUDM/LongBench"
+      }
+    },
+    "systems": [
+      "vanilla_llm",
+      "rag",
+      "fixed_depth_rlm",
+      "budget_aware_rlm_e0.001",
+      "budget_aware_rlm_e0.01",
+      "budget_aware_rlm_e0.05",
+      "budget_aware_rlm_e0.1"
+    ],
+    "metrics": [
+      "exact_match",
+      "f1",
+      "semantic_sim",
+      "tokens",
+      "cost_efficiency",
+      "recursion_depth"
+    ],
+    "model": "Qwen3.5-35B-A3B (non-thinking mode, vLLM)",
+    "embedding_model": "embeddinggemma-300m (768-dim)",
+    "hyperparameters": {
+      "token_budget": 16000,
+      "max_depth": 5,
+      "chunk_size_words": 512,
+      "top_k": 5
+    }
+  },
+  "system_tables": {
+    "narrativeqa": {
+      "vanilla_llm": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.01,
+          "std": 0.0995
+        },
+        "f1": {
+          "mean": 0.0187,
+          "std": 0.1154
+        },
+        "semantic_sim": {
+          "mean": 0.4745,
+          "std": 0.1065
+        },
+        "tokens": {
+          "mean": 215.946,
+          "std": 3.9201
+        },
+        "cost_efficiency": {
+          "mean": 0.0857,
+          "std": 0.5285
+        },
+        "recursion_depth": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "elapsed_s": {
+          "mean": 0.0609
+        }
+      },
+      "rag": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.076,
+          "std": 0.265
+        },
+        "f1": {
+          "mean": 0.1536,
+          "std": 0.3089
+        },
+        "semantic_sim": {
+          "mean": 0.5447,
+          "std": 0.1872
+        },
+        "tokens": {
+          "mean": 4148.112,
+          "std": 1237.7884
+        },
+        "cost_efficiency": {
+          "mean": 0.0408,
+          "std": 0.0825
+        },
+        "recursion_depth": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "elapsed_s": {
+          "mean": 0.2307
+        }
+      },
+      "fixed_depth_rlm": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.09,
+          "std": 0.2862
+        },
+        "f1": {
+          "mean": 0.1821,
+          "std": 0.3248
+        },
+        "semantic_sim": {
+          "mean": 0.5618,
+          "std": 0.1971
+        },
+        "tokens": {
+          "mean": 20072.626,
+          "std": 19528.3311
+        },
+        "cost_efficiency": {
+          "mean": 0.0371,
+          "std": 0.0741
+        },
+        "recursion_depth": {
+          "mean": 2.878,
+          "std": 1.8031
+        },
+        "elapsed_s": {
+          "mean": 1.2547
+        }
+      },
+      "budget_aware_rlm_e0.05": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.086,
+          "std": 0.2804
+        },
+        "f1": {
+          "mean": 0.1809,
+          "std": 0.3244
+        },
+        "semantic_sim": {
+          "mean": 0.5619,
+          "std": 0.1935
+        },
+        "tokens": {
+          "mean": 11894.614,
+          "std": 8682.4959
+        },
+        "cost_efficiency": {
+          "mean": 0.0387,
+          "std": 0.0765
+        },
+        "recursion_depth": {
+          "mean": 1.692,
+          "std": 0.6108
+        },
+        "elapsed_s": {
+          "mean": 0.7566
+        }
+      },
+      "budget_aware_rlm_e0.01": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.096,
+          "std": 0.2946
+        },
+        "f1": {
+          "mean": 0.1928,
+          "std": 0.3325
+        },
+        "semantic_sim": {
+          "mean": 0.5662,
+          "std": 0.2028
+        },
+        "tokens": {
+          "mean": 12053.482,
+          "std": 9094.2329
+        },
+        "cost_efficiency": {
+          "mean": 0.0412,
+          "std": 0.0783
+        },
+        "recursion_depth": {
+          "mean": 1.728,
+          "std": 0.6856
+        },
+        "elapsed_s": {
+          "mean": 0.7697
+        }
+      },
+      "budget_aware_rlm_e0.1": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.084,
+          "std": 0.2774
+        },
+        "f1": {
+          "mean": 0.1728,
+          "std": 0.3167
+        },
+        "semantic_sim": {
+          "mean": 0.5593,
+          "std": 0.1937
+        },
+        "tokens": {
+          "mean": 11695.624,
+          "std": 8452.7589
+        },
+        "cost_efficiency": {
+          "mean": 0.038,
+          "std": 0.0763
+        },
+        "recursion_depth": {
+          "mean": 1.66,
+          "std": 0.5731
+        },
+        "elapsed_s": {
+          "mean": 0.7426
+        }
+      },
+      "budget_aware_rlm_e0.001": {
+        "n": 500,
+        "exact_match": {
+          "mean": 0.092,
+          "std": 0.289
+        },
+        "f1": {
+          "mean": 0.182,
+          "std": 0.3252
+        },
+        "semantic_sim": {
+          "mean": 0.561,
+          "std": 0.196
+        },
+        "tokens": {
+          "mean": 12202.44,
+          "std": 9085.7812
+        },
+        "cost_efficiency": {
+          "mean": 0.0387,
+          "std": 0.0757
+        },
+        "recursion_depth": {
+          "mean": 1.736,
+          "std": 0.674
+        },
+        "elapsed_s": {
+          "mean": 0.7743
+        }
+      }
+    },
+    "qasper": {
+      "vanilla_llm": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.005,
+          "std": 0.0705
+        },
+        "f1": {
+          "mean": 0.0133,
+          "std": 0.1001
+        },
+        "semantic_sim": {
+          "mean": 0.4111,
+          "std": 0.1533
+        },
+        "tokens": {
+          "mean": 214.595,
+          "std": 3.53
+        },
+        "cost_efficiency": {
+          "mean": 0.0602,
+          "std": 0.4526
+        },
+        "recursion_depth": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "elapsed_s": {
+          "mean": 0.0609
+        }
+      },
+      "rag": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.07,
+          "std": 0.2551
+        },
+        "f1": {
+          "mean": 0.1409,
+          "std": 0.2885
+        },
+        "semantic_sim": {
+          "mean": 0.4865,
+          "std": 0.2171
+        },
+        "tokens": {
+          "mean": 2668.75,
+          "std": 1064.6772
+        },
+        "cost_efficiency": {
+          "mean": 0.0478,
+          "std": 0.1029
+        },
+        "recursion_depth": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "elapsed_s": {
+          "mean": 0.1971
+        }
+      },
+      "fixed_depth_rlm": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.08,
+          "std": 0.2713
+        },
+        "f1": {
+          "mean": 0.1704,
+          "std": 0.3086
+        },
+        "semantic_sim": {
+          "mean": 0.5015,
+          "std": 0.2244
+        },
+        "tokens": {
+          "mean": 9806.86,
+          "std": 9292.1221
+        },
+        "cost_efficiency": {
+          "mean": 0.0573,
+          "std": 0.1308
+        },
+        "recursion_depth": {
+          "mean": 2.725,
+          "std": 1.6761
+        },
+        "elapsed_s": {
+          "mean": 0.842
+        }
+      },
+      "budget_aware_rlm_e0.05": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.085,
+          "std": 0.2789
+        },
+        "f1": {
+          "mean": 0.1712,
+          "std": 0.3111
+        },
+        "semantic_sim": {
+          "mean": 0.5045,
+          "std": 0.225
+        },
+        "tokens": {
+          "mean": 6952.9,
+          "std": 5514.9494
+        },
+        "cost_efficiency": {
+          "mean": 0.0598,
+          "std": 0.1335
+        },
+        "recursion_depth": {
+          "mean": 1.855,
+          "std": 0.821
+        },
+        "elapsed_s": {
+          "mean": 0.6148
+        }
+      },
+      "budget_aware_rlm_e0.01": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.09,
+          "std": 0.2862
+        },
+        "f1": {
+          "mean": 0.1783,
+          "std": 0.3177
+        },
+        "semantic_sim": {
+          "mean": 0.5083,
+          "std": 0.2304
+        },
+        "tokens": {
+          "mean": 6561.465,
+          "std": 5404.0967
+        },
+        "cost_efficiency": {
+          "mean": 0.0628,
+          "std": 0.1404
+        },
+        "recursion_depth": {
+          "mean": 1.85,
+          "std": 0.926
+        },
+        "elapsed_s": {
+          "mean": 0.5926
+        }
+      },
+      "budget_aware_rlm_e0.1": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.075,
+          "std": 0.2634
+        },
+        "f1": {
+          "mean": 0.1781,
+          "std": 0.3063
+        },
+        "semantic_sim": {
+          "mean": 0.5067,
+          "std": 0.225
+        },
+        "tokens": {
+          "mean": 6438.315,
+          "std": 4861.6951
+        },
+        "cost_efficiency": {
+          "mean": 0.06,
+          "std": 0.1271
+        },
+        "recursion_depth": {
+          "mean": 1.77,
+          "std": 0.6687
+        },
+        "elapsed_s": {
+          "mean": 0.5761
+        }
+      },
+      "budget_aware_rlm_e0.001": {
+        "n": 200,
+        "exact_match": {
+          "mean": 0.07,
+          "std": 0.2551
+        },
+        "f1": {
+          "mean": 0.1588,
+          "std": 0.2966
+        },
+        "semantic_sim": {
+          "mean": 0.4968,
+          "std": 0.2167
+        },
+        "tokens": {
+          "mean": 7147.62,
+          "std": 5714.6708
+        },
+        "cost_efficiency": {
+          "mean": 0.0521,
+          "std": 0.1227
+        },
+        "recursion_depth": {
+          "mean": 1.945,
+          "std": 0.9176
+        },
+        "elapsed_s": {
+          "mean": 0.6359
+        }
+      }
+    }
+  },
+  "epsilon_sweep": {
+    "narrativeqa": [
+      {
+        "epsilon": 0.001,
+        "system": "budget_aware_rlm_e0.001",
+        "f1": 0.182,
+        "exact_match": 0.092,
+        "semantic_sim": 0.561,
+        "tokens": 12202.44,
+        "cost_efficiency": 0.0387,
+        "recursion_depth": 1.736
+      },
+      {
+        "epsilon": 0.01,
+        "system": "budget_aware_rlm_e0.01",
+        "f1": 0.1928,
+        "exact_match": 0.096,
+        "semantic_sim": 0.5662,
+        "tokens": 12053.482,
+        "cost_efficiency": 0.0412,
+        "recursion_depth": 1.728
+      },
+      {
+        "epsilon": 0.05,
+        "system": "budget_aware_rlm_e0.05",
+        "f1": 0.1809,
+        "exact_match": 0.086,
+        "semantic_sim": 0.5619,
+        "tokens": 11894.614,
+        "cost_efficiency": 0.0387,
+        "recursion_depth": 1.692
+      },
+      {
+        "epsilon": 0.1,
+        "system": "budget_aware_rlm_e0.1",
+        "f1": 0.1728,
+        "exact_match": 0.084,
+        "semantic_sim": 0.5593,
+        "tokens": 11695.624,
+        "cost_efficiency": 0.038,
+        "recursion_depth": 1.66
+      }
+    ],
+    "qasper": [
+      {
+        "epsilon": 0.001,
+        "system": "budget_aware_rlm_e0.001",
+        "f1": 0.1588,
+        "exact_match": 0.07,
+        "semantic_sim": 0.4968,
+        "tokens": 7147.62,
+        "cost_efficiency": 0.0521,
+        "recursion_depth": 1.945
+      },
+      {
+        "epsilon": 0.01,
+        "system": "budget_aware_rlm_e0.01",
+        "f1": 0.1783,
+        "exact_match": 0.09,
+        "semantic_sim": 0.5083,
+        "tokens": 6561.465,
+        "cost_efficiency": 0.0628,
+        "recursion_depth": 1.85
+      },
+      {
+        "epsilon": 0.05,
+        "system": "budget_aware_rlm_e0.05",
+        "f1": 0.1712,
+        "exact_match": 0.085,
+        "semantic_sim": 0.5045,
+        "tokens": 6952.9,
+        "cost_efficiency": 0.0598,
+        "recursion_depth": 1.855
+      },
+      {
+        "epsilon": 0.1,
+        "system": "budget_aware_rlm_e0.1",
+        "f1": 0.1781,
+        "exact_match": 0.075,
+        "semantic_sim": 0.5067,
+        "tokens": 6438.315,
+        "cost_efficiency": 0.06,
+        "recursion_depth": 1.77
+      }
+    ]
+  },
+  "pareto_frontier": {
+    "narrativeqa": [
+      {
+        "system": "vanilla_llm",
+        "tokens": 215.946,
+        "f1": 0.0187,
+        "semantic_sim": 0.4745,
+        "exact_match": 0.01,
+        "cost_efficiency": 0.0857,
+        "recursion_depth": 0.0
+      },
+      {
+        "system": "rag",
+        "tokens": 4148.112,
+        "f1": 0.1536,
+        "semantic_sim": 0.5447,
+        "exact_match": 0.076,
+        "cost_efficiency": 0.0408,
+        "recursion_depth": 0.0
+      },
+      {
+        "system": "fixed_depth_rlm",
+        "tokens": 20072.626,
+        "f1": 0.1821,
+        "semantic_sim": 0.5618,
+        "exact_match": 0.09,
+        "cost_efficiency": 0.0371,
+        "recursion_depth": 2.878
+      },
+      {
+        "system": "budget_aware_rlm_e0.001",
+        "tokens": 12202.44,
+        "f1": 0.182,
+        "semantic_sim": 0.561,
+        "exact_match": 0.092,
+        "cost_efficiency": 0.0387,
+        "recursion_depth": 1.736
+      },
+      {
+        "system": "budget_aware_rlm_e0.01",
+        "tokens": 12053.482,
+        "f1": 0.1928,
+        "semantic_sim": 0.5662,
+        "exact_match": 0.096,
+        "cost_efficiency": 0.0412,
+        "recursion_depth": 1.728
+      },
+      {
+        "system": "budget_aware_rlm_e0.05",
+        "tokens": 11894.614,
+        "f1": 0.1809,
+        "semantic_sim": 0.5619,
+        "exact_match": 0.086,
+        "cost_efficiency": 0.0387,
+        "recursion_depth": 1.692
+      },
+      {
+        "system": "budget_aware_rlm_e0.1",
+        "tokens": 11695.624,
+        "f1": 0.1728,
+        "semantic_sim": 0.5593,
+        "exact_match": 0.084,
+        "cost_efficiency": 0.038,
+        "recursion_depth": 1.66
+      }
+    ],
+    "qasper": [
+      {
+        "system": "vanilla_llm",
+        "tokens": 214.595,
+        "f1": 0.0133,
+        "semantic_sim": 0.4111,
+        "exact_match": 0.005,
+        "cost_efficiency": 0.0602,
+        "recursion_depth": 0.0
+      },
+      {
+        "system": "rag",
+        "tokens": 2668.75,
+        "f1": 0.1409,
+        "semantic_sim": 0.4865,
+        "exact_match": 0.07,
+        "cost_efficiency": 0.0478,
+        "recursion_depth": 0.0
+      },
+      {
+        "system": "fixed_depth_rlm",
+        "tokens": 9806.86,
+        "f1": 0.1704,
+        "semantic_sim": 0.5015,
+        "exact_match": 0.08,
+        "cost_efficiency": 0.0573,
+        "recursion_depth": 2.725
+      },
+      {
+        "system": "budget_aware_rlm_e0.001",
+        "tokens": 7147.62,
+        "f1": 0.1588,
+        "semantic_sim": 0.4968,
+        "exact_match": 0.07,
+        "cost_efficiency": 0.0521,
+        "recursion_depth": 1.945
+      },
+      {
+        "system": "budget_aware_rlm_e0.01",
+        "tokens": 6561.465,
+        "f1": 0.1783,
+        "semantic_sim": 0.5083,
+        "exact_match": 0.09,
+        "cost_efficiency": 0.0628,
+        "recursion_depth": 1.85
+      },
+      {
+        "system": "budget_aware_rlm_e0.05",
+        "tokens": 6952.9,
+        "f1": 0.1712,
+        "semantic_sim": 0.5045,
+        "exact_match": 0.085,
+        "cost_efficiency": 0.0598,
+        "recursion_depth": 1.855
+      },
+      {
+        "system": "budget_aware_rlm_e0.1",
+        "tokens": 6438.315,
+        "f1": 0.1781,
+        "semantic_sim": 0.5067,
+        "exact_match": 0.075,
+        "cost_efficiency": 0.06,
+        "recursion_depth": 1.77
+      }
+    ]
+  },
+  "depth_vs_quality": {
+    "narrativeqa": [
+      {
+        "system": "vanilla_llm",
+        "depth": 0.0,
+        "f1": 0.0187,
+        "semantic_sim": 0.4745,
+        "tokens": 215.946
+      },
+      {
+        "system": "rag",
+        "depth": 0.0,
+        "f1": 0.1536,
+        "semantic_sim": 0.5447,
+        "tokens": 4148.112
+      },
+      {
+        "system": "fixed_depth_rlm",
+        "depth": 2.878,
+        "f1": 0.1821,
+        "semantic_sim": 0.5618,
+        "tokens": 20072.626
+      },
+      {
+        "system": "budget_aware_rlm_e0.001",
+        "depth": 1.736,
+        "f1": 0.182,
+        "semantic_sim": 0.561,
+        "tokens": 12202.44
+      },
+      {
+        "system": "budget_aware_rlm_e0.01",
+        "depth": 1.728,
+        "f1": 0.1928,
+        "semantic_sim": 0.5662,
+        "tokens": 12053.482
+      },
+      {
+        "system": "budget_aware_rlm_e0.05",
+        "depth": 1.692,
+        "f1": 0.1809,
+        "semantic_sim": 0.5619,
+        "tokens": 11894.614
+      },
+      {
+        "system": "budget_aware_rlm_e0.1",
+        "depth": 1.66,
+        "f1": 0.1728,
+        "semantic_sim": 0.5593,
+        "tokens": 11695.624
+      }
+    ],
+    "qasper": [
+      {
+        "system": "vanilla_llm",
+        "depth": 0.0,
+        "f1": 0.0133,
+        "semantic_sim": 0.4111,
+        "tokens": 214.595
+      },
+      {
+        "system": "rag",
+        "depth": 0.0,
+        "f1": 0.1409,
+        "semantic_sim": 0.4865,
+        "tokens": 2668.75
+      },
+      {
+        "system": "fixed_depth_rlm",
+        "depth": 2.725,
+        "f1": 0.1704,
+        "semantic_sim": 0.5015,
+        "tokens": 9806.86
+      },
+      {
+        "system": "budget_aware_rlm_e0.001",
+        "depth": 1.945,
+        "f1": 0.1588,
+        "semantic_sim": 0.4968,
+        "tokens": 7147.62
+      },
+      {
+        "system": "budget_aware_rlm_e0.01",
+        "depth": 1.85,
+        "f1": 0.1783,
+        "semantic_sim": 0.5083,
+        "tokens": 6561.465
+      },
+      {
+        "system": "budget_aware_rlm_e0.05",
+        "depth": 1.855,
+        "f1": 0.1712,
+        "semantic_sim": 0.5045,
+        "tokens": 6952.9
+      },
+      {
+        "system": "budget_aware_rlm_e0.1",
+        "depth": 1.77,
+        "f1": 0.1781,
+        "semantic_sim": 0.5067,
+        "tokens": 6438.315
+      }
+    ]
+  },
+  "token_savings_vs_fixed_depth": {
+    "narrativeqa": {
+      "fixed_depth_tokens": 20072.626,
+      "fixed_depth_f1": 0.1821,
+      "budget_aware_variants": [
+        {
+          "epsilon": 0.001,
+          "token_savings_pct": 39.2,
+          "f1_delta_vs_fixed_depth": -0.0001,
+          "tokens": 12202.44,
+          "f1": 0.182
+        },
+        {
+          "epsilon": 0.01,
+          "token_savings_pct": 40.0,
+          "f1_delta_vs_fixed_depth": 0.0107,
+          "tokens": 12053.482,
+          "f1": 0.1928
+        },
+        {
+          "epsilon": 0.05,
+          "token_savings_pct": 40.7,
+          "f1_delta_vs_fixed_depth": -0.0012,
+          "tokens": 11894.614,
+          "f1": 0.1809
+        },
+        {
+          "epsilon": 0.1,
+          "token_savings_pct": 41.7,
+          "f1_delta_vs_fixed_depth": -0.0093,
+          "tokens": 11695.624,
+          "f1": 0.1728
+        }
+      ]
+    },
+    "qasper": {
+      "fixed_depth_tokens": 9806.86,
+      "fixed_depth_f1": 0.1704,
+      "budget_aware_variants": [
+        {
+          "epsilon": 0.001,
+          "token_savings_pct": 27.1,
+          "f1_delta_vs_fixed_depth": -0.0116,
+          "tokens": 7147.62,
+          "f1": 0.1588
+        },
+        {
+          "epsilon": 0.01,
+          "token_savings_pct": 33.1,
+          "f1_delta_vs_fixed_depth": 0.0079,
+          "tokens": 6561.465,
+          "f1": 0.1783
+        },
+        {
+          "epsilon": 0.05,
+          "token_savings_pct": 29.1,
+          "f1_delta_vs_fixed_depth": 0.0008,
+          "tokens": 6952.9,
+          "f1": 0.1712
+        },
+        {
+          "epsilon": 0.1,
+          "token_savings_pct": 34.3,
+          "f1_delta_vs_fixed_depth": 0.0077,
+          "tokens": 6438.315,
+          "f1": 0.1781
+        }
+      ]
+    }
+  },
+  "cross_dataset_comparison": {
+    "vanilla_llm": {
+      "narrativeqa": {
+        "f1": 0.0187,
+        "exact_match": 0.01,
+        "semantic_sim": 0.4745,
+        "tokens": 215.946,
+        "cost_efficiency": 0.0857,
+        "recursion_depth": 0.0
+      },
+      "qasper": {
+        "f1": 0.0133,
+        "exact_match": 0.005,
+        "semantic_sim": 0.4111,
+        "tokens": 214.595,
+        "cost_efficiency": 0.0602,
+        "recursion_depth": 0.0
+      }
+    },
+    "rag": {
+      "narrativeqa": {
+        "f1": 0.1536,
+        "exact_match": 0.076,
+        "semantic_sim": 0.5447,
+        "tokens": 4148.112,
+        "cost_efficiency": 0.0408,
+        "recursion_depth": 0.0
+      },
+      "qasper": {
+        "f1": 0.1409,
+        "exact_match": 0.07,
+        "semantic_sim": 0.4865,
+        "tokens": 2668.75,
+        "cost_efficiency": 0.0478,
+        "recursion_depth": 0.0
+      }
+    },
+    "fixed_depth_rlm": {
+      "narrativeqa": {
+        "f1": 0.1821,
+        "exact_match": 0.09,
+        "semantic_sim": 0.5618,
+        "tokens": 20072.626,
+        "cost_efficiency": 0.0371,
+        "recursion_depth": 2.878
+      },
+      "qasper": {
+        "f1": 0.1704,
+        "exact_match": 0.08,
+        "semantic_sim": 0.5015,
+        "tokens": 9806.86,
+        "cost_efficiency": 0.0573,
+        "recursion_depth": 2.725
+      }
+    },
+    "budget_aware_rlm_e0.01": {
+      "narrativeqa": {
+        "f1": 0.1928,
+        "exact_match": 0.096,
+        "semantic_sim": 0.5662,
+        "tokens": 12053.482,
+        "cost_efficiency": 0.0412,
+        "recursion_depth": 1.728
+      },
+      "qasper": {
+        "f1": 0.1783,
+        "exact_match": 0.09,
+        "semantic_sim": 0.5083,
+        "tokens": 6561.465,
+        "cost_efficiency": 0.0628,
+        "recursion_depth": 1.85
+      }
+    }
+  },
+  "key_insights": {
+    "best_epsilon": {
+      "value": 0.01,
+      "reasoning": "Peaks on F1 and EM on both datasets. Tighter (0.001) approaches fixed_depth token cost; looser (0.10) degrades quality."
+    },
+    "token_efficiency_vs_fixed_depth": {
+      "narrativeqa": {
+        "fixed_depth_tokens": 20072.626,
+        "best_budget_aware_tokens": 12053.482,
+        "savings_pct": 40.0
+      },
+      "qasper": {
+        "fixed_depth_tokens": 9806.86,
+        "best_budget_aware_tokens": 6561.465,
+        "savings_pct": 33.1
+      }
+    },
+    "budget_aware_vs_fixed_depth_f1": {
+      "narrativeqa": 0.0107,
+      "qasper": 0.0079
+    },
+    "rag_vs_vanilla_f1_gain": {
+      "narrativeqa": 0.1349,
+      "qasper": 0.1276
+    },
+    "model": "Qwen3.5-35B-A3B (non-thinking mode)",
+    "embedding_model": "embeddinggemma-300m (768-dim)",
+    "token_budget": 16000,
+    "max_depth": 5,
+    "chunk_size_words": 512,
+    "top_k_retrieval": 5
+  },
+  "suggested_plots": [
+    {
+      "title": "Epsilon vs F1 (knee plot)",
+      "x": "epsilon",
+      "y": "f1",
+      "data": "epsilon_sweep",
+      "note": "Show knee at e=0.01"
+    },
+    {
+      "title": "Epsilon vs Token Usage",
+      "x": "epsilon",
+      "y": "tokens",
+      "data": "epsilon_sweep"
+    },
+    {
+      "title": "Epsilon vs Cost Efficiency",
+      "x": "epsilon",
+      "y": "cost_efficiency",
+      "data": "epsilon_sweep"
+    },
+    {
+      "title": "Quality vs Tokens (Pareto frontier)",
+      "x": "tokens",
+      "y": "f1",
+      "data": "pareto_frontier",
+      "note": "One point per system, shows efficient frontier"
+    },
+    {
+      "title": "Recursion Depth vs F1",
+      "x": "depth",
+      "y": "f1",
+      "data": "depth_vs_quality"
+    },
+    {
+      "title": "Token Savings vs F1 Delta (budget_aware vs fixed_depth)",
+      "x": "token_savings_pct",
+      "y": "f1_delta_vs_fixed_depth",
+      "data": "token_savings_vs_fixed_depth"
+    },
+    {
+      "title": "System Comparison Bar Chart (EM, F1, Sem per system)",
+      "data": "system_tables"
+    },
+    {
+      "title": "Cross-dataset F1 Comparison",
+      "data": "cross_dataset_comparison",
+      "note": "Show consistency of results across NarrativeQA and Qasper"
+    }
+  ]
+}

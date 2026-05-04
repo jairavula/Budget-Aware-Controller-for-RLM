@@ -4,3 +4,20 @@ __pycache__/
 .env
 data/
 *.egg-info/
+
+# dev artifacts
+.claude/
+capstone_results.tar.gz
+RESULTS_README.md
+MILESTONE_REPORT.md
+MILESTONE_REPORT.html
+Milestone_Report.pdf
+Capstone Project Detailed Rubrics.pdf
+
+# dev result files
+results/eval_*.json
+results/test_*.json
+results/test_*.jsonl
+results/test_*.crashes.jsonl
+results/test_logging.*
+results/narrativeqa_2samples*
